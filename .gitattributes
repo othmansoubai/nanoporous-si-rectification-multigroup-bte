@@ -1,0 +1,3 @@
+# Keep every file byte for byte (no end-of-line conversion): the scripts check md5 sums of their inputs
+# and MANIFEST.md5 lists the md5 of every file.
+* -text

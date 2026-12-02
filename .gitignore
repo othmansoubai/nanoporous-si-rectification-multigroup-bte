@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# outputs of the scripts (regenerated)
+solver/work/
+solver/logs/
+solver/alma/
+figures/p6_figures_out/
+figures/arrange_figs/
+supplement_tables/tables/
+# the result archives (about 250 MB) are not part of the repository
+supplement_tables/inputs/p6_arrange_meshes.zip
+archives/

@@ -1,0 +1,253 @@
+{
+  "material_csv_sha256": "0b852db8108ead1ef580fe6eff24dfe1a09b0b37633f65974ce63e20ed132a47",
+  "physics": "300 K; 100 nm; four Phase16 effective MFP groups; N=8 half-bin angles; ideal hot/cold; no pore",
+  "benchmarks": [
+    {
+      "method": "upwind",
+      "cells": 12,
+      "n_phi": 8,
+      "kappa_left_W_mK": 59.569422166347934,
+      "kappa_right_W_mK": 59.569422166347906,
+      "contact_mismatch_relative": 4.77119105688758e-16,
+      "group_contact_kappa_W_mK": [
+        41.87229878920336,
+        13.798869027863173,
+        3.531916588889357,
+        0.36633776039201105
+      ],
+      "collision_closure_K": 0.0,
+      "iterations": 81,
+      "final_max_update_K": 1.856792497534343e-12,
+      "bulk_discrete_W_mK": 160.47648578043092,
+      "temperature_extrema_K": [
+        -0.3425464157191539,
+        0.3425464157191537
+      ]
+    },
+    {
+      "method": "upwind",
+      "cells": 24,
+      "n_phi": 8,
+      "kappa_left_W_mK": 55.3130758565465,
+      "kappa_right_W_mK": 55.31307585654649,
+      "contact_mismatch_relative": 1.284583662645846e-16,
+      "group_contact_kappa_W_mK": [
+        37.80398853369798,
+        13.613296883733755,
+        3.5294552667617594,
+        0.366335172353
+      ],
+      "collision_closure_K": 0.0,
+      "iterations": 84,
+      "final_max_update_K": 1.5148160503741792e-12,
+      "bulk_discrete_W_mK": 160.47648578043092,
+      "temperature_extrema_K": [
+        -0.37148572154163995,
+        0.37148572154163984
+      ]
+    },
+    {
+      "method": "upwind",
+      "cells": 48,
+      "n_phi": 8,
+      "kappa_left_W_mK": 53.0805130416478,
+      "kappa_right_W_mK": 53.08051304164782,
+      "contact_mismatch_relative": 4.015839495763334e-16,
+      "group_contact_kappa_W_mK": [
+        35.66829866336625,
+        13.517660249458585,
+        3.528220240987411,
+        0.3663338878355727
+      ],
+      "collision_closure_K": 0.0,
+      "iterations": 85,
+      "final_max_update_K": 1.8048618155575014e-12,
+      "bulk_discrete_W_mK": 160.47648578043092,
+      "temperature_extrema_K": [
+        -0.3873595294927024,
+        0.38735952949270247
+      ]
+    },
+    {
+      "method": "upwind",
+      "cells": 96,
+      "n_phi": 8,
+      "kappa_left_W_mK": 51.936454388189325,
+      "kappa_right_W_mK": 51.93645438818935,
+      "contact_mismatch_relative": 4.104300596547933e-16,
+      "group_contact_kappa_W_mK": [
+        34.57336835613112,
+        13.46915054102167,
+        3.527602242476674,
+        0.36633324855987964
+      ],
+      "collision_closure_K": 0.0,
+      "iterations": 86,
+      "final_max_update_K": 1.7886803149735897e-12,
+      "bulk_discrete_W_mK": 160.47648578043092,
+      "temperature_extrema_K": [
+        -0.3958108170092111,
+        0.39581081700921106
+      ]
+    },
+    {
+      "method": "upwind",
+      "cells": 192,
+      "n_phi": 8,
+      "kappa_left_W_mK": 51.35724644756811,
+      "kappa_right_W_mK": 51.35724644756807,
+      "contact_mismatch_relative": 6.91764828635732e-16,
+      "group_contact_kappa_W_mK": [
+        34.01889181449298,
+        13.444728476771765,
+        3.527293226532858,
+        0.36633292977047477
+      ],
+      "collision_closure_K": 0.0,
+      "iterations": 87,
+      "final_max_update_K": 1.5760726057578722e-12,
+      "bulk_discrete_W_mK": 160.47648578043092,
+      "temperature_extrema_K": [
+        -0.40020396953419596,
+        0.40020396953419574
+      ]
+    },
+    {
+      "method": "upwind",
+      "cells": 384,
+      "n_phi": 8,
+      "kappa_left_W_mK": 51.06581653826716,
+      "kappa_right_W_mK": 51.06581653826717,
+      "contact_mismatch_relative": 2.782850775440518e-16,
+      "group_contact_kappa_W_mK": [
+        33.73986841328625,
+        13.432476624296097,
+        3.5271387300816985,
+        0.3663327706031293
+      ],
+      "collision_closure_K": 0.0,
+      "iterations": 87,
+      "final_max_update_K": 1.6984191830715645e-12,
+      "bulk_discrete_W_mK": 160.47648578043092,
+      "temperature_extrema_K": [
+        -0.40244964527725047,
+        0.4024496452772504
+      ]
+    },
+    {
+      "method": "exact",
+      "cells": 96,
+      "n_phi": 8,
+      "kappa_left_W_mK": 50.79335260717902,
+      "kappa_right_W_mK": 50.79335260717894,
+      "contact_mismatch_relative": 1.5387781455986055e-15,
+      "group_contact_kappa_W_mK": [
+        33.47950449824253,
+        13.42052806471085,
+        3.5269874295421193,
+        0.3663326146834459
+      ],
+      "collision_closure_K": 0.0,
+      "iterations": 87,
+      "final_max_update_K": 1.8050838601624264e-12,
+      "bulk_discrete_W_mK": 160.47648578043092,
+      "temperature_extrema_K": [
+        -0.39951518743494946,
+        0.3995151874349492
+      ]
+    },
+    {
+      "method": "exact",
+      "cells": 192,
+      "n_phi": 8,
+      "kappa_left_W_mK": 50.778207753383256,
+      "kappa_right_W_mK": 50.77820775338327,
+      "contact_mismatch_relative": 2.7986128979227625e-16,
+      "group_contact_kappa_W_mK": [
+        33.46460957729187,
+        13.420280520377453,
+        3.5269850433477785,
+        0.3663326123661727
+      ],
+      "collision_closure_K": 0.0,
+      "iterations": 87,
+      "final_max_update_K": 1.82620585320592e-12,
+      "bulk_discrete_W_mK": 160.47648578043092,
+      "temperature_extrema_K": [
+        -0.40212834677537257,
+        0.40212834677537257
+      ]
+    },
+    {
+      "method": "exact",
+      "cells": 384,
+      "n_phi": 8,
+      "kappa_left_W_mK": 50.7744197588287,
+      "kappa_right_W_mK": 50.774419758828685,
+      "contact_mismatch_relative": 2.7988216867275985e-16,
+      "group_contact_kappa_W_mK": [
+        33.460884067648635,
+        13.420218632598887,
+        3.526984446794317,
+        0.3663326117868483
+      ],
+      "collision_closure_K": 0.0,
+      "iterations": 87,
+      "final_max_update_K": 1.8315626792997364e-12,
+      "bulk_discrete_W_mK": 160.47648578043092,
+      "temperature_extrema_K": [
+        -0.403431255155609,
+        0.40343125515560896
+      ]
+    },
+    {
+      "method": "exact",
+      "cells": 768,
+      "n_phi": 8,
+      "kappa_left_W_mK": 50.773472648776035,
+      "kappa_right_W_mK": 50.77347264877605,
+      "contact_mismatch_relative": 2.79887389493824e-16,
+      "group_contact_kappa_W_mK": [
+        33.45995257892791,
+        13.420203160550454,
+        3.526984297655664,
+        0.36633261164201486
+      ],
+      "collision_closure_K": 0.0,
+      "iterations": 87,
+      "final_max_update_K": 1.8329782136561334e-12,
+      "bulk_discrete_W_mK": 160.47648578043092,
+      "temperature_extrema_K": [
+        -0.40408173816024656,
+        0.40408173816024656
+      ]
+    },
+    {
+      "method": "exact",
+      "cells": 1536,
+      "n_phi": 8,
+      "kappa_left_W_mK": 50.77323586429825,
+      "kappa_right_W_mK": 50.773235864298286,
+      "contact_mismatch_relative": 6.997217369197908e-16,
+      "group_contact_kappa_W_mK": [
+        33.4597196997895,
+        13.420199292531997,
+        3.526984260370987,
+        0.3663326116058013
+      ],
+      "collision_closure_K": 0.0,
+      "iterations": 87,
+      "final_max_update_K": 1.8332002582610585e-12,
+      "bulk_discrete_W_mK": 160.47648578043092,
+      "temperature_extrema_K": [
+        -0.404406729879629,
+        0.4044067298796289
+      ]
+    }
+  ],
+  "caveats": [
+    "independent 1D slab model, not third party software",
+    "no finite-temperature rectification",
+    "exact characteristic refers to integration within each constant-source cell"
+  ]
+}

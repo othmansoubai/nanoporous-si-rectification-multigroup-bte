@@ -1,0 +1,210 @@
+nohup: ignoring input
+host ip-172-31-2-184  start 2026-11-26T01:53:48Z  cpus 16  memory 129 GB
+python 3.12.3 | numpy 2.1.3 | scipy 1.16.3 | gmsh 4.13.1
+
+===== 0. inputs =====
+8eeb4adee53a7db68ceb270e4b5f8337  p6_angular.py
+ba6f33fa3d9906013e1ffaba8ba577e3  p6_groups.py
+1ab3867ccc0c33cac34ccf15209a9770  p6_fastsolve.py
+18d9864ee8c72e1d9098400e7e0ae0b2  run_p6_aws_angular.sh
+   inputs present
+
+===== 1. check =====
+    PASS  8/8 frozen files identical
+C0a PASS  frozen sources
+C0b PASS  R(G3 archived, 8 directions) = +0.110267053 %  (archived +0.110267053 %)
+    PASS  Si_Tm150_log8.zip              f2e868f6
+    PASS  Si_Tm300_log8.zip              2c9e656c
+    PASS  Si_Tm700_log8.zip              6788838a
+    PASS  log8_tm300_G5c_L10.json        863bb3f8
+    PASS  log8_tm300_G6c_L10.json        1d376f5b
+    PASS  log8_tm300_G5c_L30.json        6cbb88a9
+    PASS  log8_tm300_G6c_L30.json        a047b1c5
+    PASS  log8_tm300_G5c_L100.json       09bade43
+    PASS  log8_tm300_G6c_L100.json       dac8cda6
+    PASS  log8_tm300_G5c_L150.json       a7994b7d
+    PASS  log8_tm300_G6c_L150.json       7abbe2d7
+    PASS  log8_tm300_G5c_L200.json       bd1f6c60
+    PASS  log8_tm300_G6c_L200.json       1f215c8f
+    PASS  log8_tm150_G5c_L300.json       495a0846
+    PASS  log8_tm150_G6c_L300.json       35d4ba0c
+    PASS  log8_tm700_G5c_L50.json        674b86ed
+    PASS  log8_tm700_G6c_L50.json        34a3ab9f
+    PASS  conv_x0.35_r0.18.json          dc7c1e7a
+    PASS  conv_x0.50_r0.18.json          da6eabfe
+    PASS  fields_conv_x0.35_r0.18.npz    44abbf7b
+    PASS  fields_conv_x0.50_r0.18.npz    0aad49f1
+    PASS  G5c reference mesh: 9875 triangles
+    PASS  G6c reference mesh: 19995 triangles, content 905112799474d1bb... = production mesh
+    A1 PASS  N_d =  8: first angle 22.5000 deg, moments error 6.9e-17, mirror error 8.5e-14 deg
+    A1 PASS  N_d = 16: first angle 11.2500 deg, moments error 5.6e-17, mirror error 1.4e-14 deg
+    A2 PASS  N_d = 16: Jacobian vs FD 4.0e-12, hot/cold current balance 7.3e-17, k = 39.029541 W/mK  [2.7 s]
+    A1 PASS  N_d = 32: first angle 5.6250 deg, moments error 6.2e-17, mirror error 2.8e-14 deg
+    A2 PASS  N_d = 32: Jacobian vs FD 6.1e-12, hot/cold current balance 0.0e+00, k = 39.007899 W/mK  [7.7 s]
+    A1 PASS  N_d = 64: first angle 2.8125 deg, moments error 5.2e-17, mirror error 8.5e-14 deg
+    A2 PASS  N_d = 64: Jacobian vs FD 6.2e-12, hot/cold current balance 7.3e-17, k = 39.002625 W/mK  [38.2 s]
+CHECK ALL PASSED
+   CHECK ALL PASSED
+
+===== 2. runs (pool) =====
+p6_angular pool: 42 runs to do (0 already done), memory budget 126 GB, at most 8 processes
+  [   0.0 min] start ref_tm300_G5c_L30_nd64             (~37 GB; 1 running, ~37 GB)
+  [   0.0 min] start ref_tm150_G6c_L300_nd32            (~32 GB; 2 running, ~69 GB)
+  [   0.0 min] start centred_tm300_G6c_L100_nd32        (~30 GB; 3 running, ~99 GB)
+  [   0.0 min] start ref_tm150_G5c_L300_nd32            (~16 GB; 4 running, ~114 GB)
+  [   0.0 min] start ref_tm150_G6c_L300_nd8             (~7 GB; 5 running, ~121 GB)
+  [   0.0 min] start ref_tm150_G5c_L300_nd8             (~3 GB; 6 running, ~125 GB)
+  [   7.2 min] done  ref_tm150_G5c_L300_nd8             R +0.403148 %  k 64.2808  [428 s, 3.11 GB]
+  [   7.2 min] start ref_tm300_G5c_L100_nd8             (~3 GB; 6 running, ~124 GB)
+  [  11.8 min] done  ref_tm300_G5c_L100_nd8             R +0.143476 %  k 29.7666  [280 s, 2.68 GB]
+  [  11.8 min] start ref_tm300_G5c_L10_nd8              (~3 GB; 6 running, ~124 GB)
+  [  14.0 min] done  ref_tm300_G5c_L10_nd8              R +0.066303 %  k 5.4695  [129 s, 2.78 GB]
+  [  14.0 min] start ref_tm300_G5c_L150_nd8             (~3 GB; 6 running, ~124 GB)
+  [  17.0 min] done  ref_tm150_G6c_L300_nd8             R +0.405149 %  k 64.0081  [1019 s, 5.86 GB]
+  [  17.0 min] start centred_tm300_G6c_L100_nd8         (~6 GB; 6 running, ~124 GB)
+  [  19.5 min] done  ref_tm300_G5c_L150_nd8             R +0.143764 %  k 37.0915  [325 s, 2.74 GB]
+  [  19.5 min] start ref_tm300_G5c_L200_nd8             (~3 GB; 6 running, ~124 GB)
+  [  25.7 min] done  ref_tm300_G5c_L200_nd8             R +0.138442 %  k 42.6769  [368 s, 2.7 GB]
+  [  25.7 min] start ref_tm300_G5c_L30_nd8              (~3 GB; 6 running, ~124 GB)
+  [  26.9 min] done  centred_tm300_G6c_L100_nd8         R +0.000216 %  k 29.5983  [594 s, 4.3 GB]
+  [  26.9 min] start ref_tm300_G6c_L100_nd8             (~6 GB; 6 running, ~124 GB)
+  [  28.7 min] done  ref_tm300_G5c_L30_nd8              R +0.106093 %  k 13.3133  [177 s, 2.74 GB]
+  [  28.7 min] start ref_tm700_G5c_L50_nd8              (~3 GB; 6 running, ~124 GB)
+  [  32.5 min] done  ref_tm700_G5c_L50_nd8              R +0.050744 %  k 14.9357  [227 s, 2.73 GB]
+  [  37.5 min] done  ref_tm300_G6c_L100_nd8             R +0.144291 %  k 29.6274  [630 s, 4.41 GB]
+  [  37.5 min] start ref_tm300_G6c_L10_nd8              (~6 GB; 5 running, ~121 GB)
+  [  42.6 min] done  ref_tm150_G5c_L300_nd32            R +0.402739 %  k 64.0617  [2551 s, 11.74 GB]
+  [  42.6 min] done  ref_tm300_G6c_L10_nd8              R +0.066329 %  k 5.4635  [301 s, 4.6 GB]
+  [  42.6 min] start ref_tm300_G5c_L100_nd32            (~15 GB; 4 running, ~114 GB)
+  [  42.6 min] start centred_tm300_G6c_L100_nd16        (~12 GB; 5 running, ~126 GB)
+  [  59.0 min] done  centred_tm300_G6c_L100_nd32        R +0.000237 %  k 29.4969  [3540 s, 24.03 GB]
+  [  59.0 min] start ref_tm300_G6c_L100_nd32            (~30 GB; 5 running, ~126 GB)
+  [  61.9 min] done  ref_tm300_G5c_L30_nd64             R +0.106860 %  k 13.2580  [3710 s, 32.49 GB]
+  [  61.9 min] start ref_tm300_G6c_L10_nd32             (~30 GB; 5 running, ~119 GB)
+  [  61.9 min] start ref_tm300_G6c_L150_nd8             (~6 GB; 6 running, ~125 GB)
+  [  65.5 min] done  centred_tm300_G6c_L100_nd16        R +0.000214 %  k 29.5150  [1370 s, 9.56 GB]
+  [  65.5 min] start ref_tm300_G6c_L100_nd16            (~12 GB; 6 running, ~125 GB)
+  [  69.8 min] done  ref_tm300_G5c_L100_nd32            R +0.143288 %  k 29.6693  [1627 s, 11.19 GB]
+  [  69.8 min] start ref_tm300_G5c_L10_nd32             (~15 GB; 6 running, ~125 GB)
+  [  74.8 min] done  ref_tm300_G6c_L150_nd8             R +0.144920 %  k 36.8512  [770 s, 4.53 GB]
+  [  74.8 min] start ref_tm300_G6c_L200_nd8             (~6 GB; 6 running, ~125 GB)
+  [  83.5 min] done  ref_tm300_G5c_L10_nd32             R +0.067832 %  k 5.4418  [820 s, 11.43 GB]
+  [  83.5 min] start ref_tm300_G5c_L150_nd32            (~15 GB; 6 running, ~125 GB)
+  [  89.3 min] done  ref_tm300_G6c_L200_nd8             R +0.139871 %  k 42.3262  [869 s, 4.57 GB]
+  [  89.3 min] start ref_tm300_G6c_L30_nd8              (~6 GB; 6 running, ~125 GB)
+  [  91.3 min] done  ref_tm300_G6c_L10_nd32             R +0.067942 %  k 5.4356  [1758 s, 23.74 GB]
+  [  91.3 min] done  ref_tm300_G6c_L100_nd16            R +0.145893 %  k 29.5402  [1542 s, 9.81 GB]
+  [  91.3 min] start ref_tm300_G6c_L150_nd32            (~30 GB; 5 running, ~113 GB)
+  [  91.3 min] start ref_tm300_G6c_L10_nd16             (~12 GB; 6 running, ~125 GB)
+  [  92.3 min] done  ref_tm150_G6c_L300_nd32            R +0.405577 %  k 63.7887  [5532 s, 24.45 GB]
+  [  92.3 min] start ref_tm300_G6c_L200_nd32            (~30 GB; 6 running, ~123 GB)
+  [  96.2 min] done  ref_tm300_G6c_L30_nd8              R +0.106273 %  k 13.2869  [410 s, 4.38 GB]
+  [  96.2 min] start ref_tm700_G6c_L50_nd8              (~6 GB; 6 running, ~123 GB)
+  [ 103.7 min] done  ref_tm300_G6c_L10_nd16             R +0.068320 %  k 5.4356  [743 s, 9.98 GB]
+  [ 103.7 min] start ref_tm300_G6c_L150_nd16            (~12 GB; 6 running, ~123 GB)
+  [ 105.0 min] done  ref_tm700_G6c_L50_nd8              R +0.051130 %  k 14.8478  [526 s, 4.39 GB]
+  [ 105.0 min] start ref_tm300_G5c_L100_nd16            (~6 GB; 6 running, ~123 GB)
+  [ 115.9 min] done  ref_tm300_G5c_L150_nd32            R +0.143242 %  k 36.9793  [1945 s, 11.16 GB]
+  [ 115.9 min] start ref_tm300_G5c_L200_nd32            (~15 GB; 6 running, ~123 GB)
+  [ 116.0 min] done  ref_tm300_G5c_L100_nd16            R +0.144633 %  k 29.6835  [656 s, 4.62 GB]
+  [ 116.0 min] start ref_tm300_G5c_L10_nd16             (~6 GB; 6 running, ~123 GB)
+  [ 118.8 min] done  ref_tm300_G6c_L100_nd32            R +0.144320 %  k 29.5298  [3589 s, 23.19 GB]
+  [ 118.8 min] start ref_tm300_G6c_L30_nd32             (~30 GB; 6 running, ~123 GB)
+  [ 121.3 min] done  ref_tm300_G5c_L10_nd16             R +0.068216 %  k 5.4427  [316 s, 4.7 GB]
+  [ 121.3 min] start ref_tm300_G5c_L150_nd16            (~6 GB; 6 running, ~123 GB)
+  [ 133.8 min] done  ref_tm300_G6c_L150_nd16            R +0.145874 %  k 36.7466  [1807 s, 9.79 GB]
+  [ 133.8 min] start ref_tm300_G6c_L200_nd16            (~12 GB; 6 running, ~123 GB)
+  [ 134.5 min] done  ref_tm300_G5c_L150_nd16            R +0.144167 %  k 36.9948  [786 s, 4.84 GB]
+  [ 134.5 min] start ref_tm300_G5c_L200_nd16            (~6 GB; 6 running, ~123 GB)
+  [ 149.1 min] done  ref_tm300_G5c_L200_nd16            R +0.138350 %  k 42.5736  [870 s, 4.63 GB]
+  [ 149.1 min] start ref_tm300_G5c_L30_nd16             (~6 GB; 6 running, ~123 GB)
+  [ 151.8 min] done  ref_tm300_G5c_L200_nd32            R +0.137728 %  k 42.5576  [2151 s, 11.05 GB]
+  [ 151.8 min] start ref_tm300_G5c_L30_nd32             (~15 GB; 6 running, ~123 GB)
+  [ 156.3 min] done  ref_tm300_G5c_L30_nd16             R +0.108287 %  k 13.2662  [431 s, 4.67 GB]
+  [ 159.0 min] done  ref_tm300_G6c_L30_nd32             R +0.107610 %  k 13.2344  [2408 s, 23.41 GB]
+  [ 159.0 min] start ref_tm700_G6c_L50_nd32             (~30 GB; 5 running, ~117 GB)
+  [ 162.6 min] done  ref_tm300_G6c_L150_nd32            R +0.144715 %  k 36.7364  [4280 s, 23.05 GB]
+  [ 162.6 min] start ref_tm700_G5c_L50_nd32             (~15 GB; 5 running, ~102 GB)
+  [ 162.6 min] start ref_tm300_G6c_L30_nd16             (~12 GB; 6 running, ~114 GB)
+  [ 167.7 min] done  ref_tm300_G6c_L200_nd16            R +0.140488 %  k 42.2105  [2028 s, 9.75 GB]
+  [ 169.7 min] done  ref_tm300_G5c_L30_nd32             R +0.107224 %  k 13.2604  [1066 s, 11.32 GB]
+  [ 172.7 min] done  ref_tm300_G6c_L200_nd32            R +0.139631 %  k 42.2016  [4823 s, 23.03 GB]
+  [ 179.3 min] done  ref_tm300_G6c_L30_nd16             R +0.108699 %  k 13.2383  [1004 s, 9.9 GB]
+  [ 184.6 min] done  ref_tm700_G5c_L50_nd32             R +0.050659 %  k 14.8898  [1319 s, 11.18 GB]
+  [ 206.9 min] done  ref_tm700_G6c_L50_nd32             R +0.051113 %  k 14.8013  [2874 s, 23.08 GB]
+POOL DONE: 0 failed
+
+===== 3. summary =====
+====================================================================================================
+p6_angular summary: 42 of 42 runs present
+====================================================================================================
+A4  PASS  not converged: none; unresolved levels: none
+
+A0  N_d = 8 against the archived production runs (largest relative difference)
+    T_m = 150 K  L =   300 nm  G5c:  k 0.0e+00   R 0.0e+00   group table 0.0e+00
+    T_m = 150 K  L =   300 nm  G6c:  k 0.0e+00   R 0.0e+00   group table 0.0e+00
+    T_m = 300 K  L =    10 nm  G5c:  k 0.0e+00   R 0.0e+00   group table 0.0e+00
+    T_m = 300 K  L =    10 nm  G6c:  k 0.0e+00   R 0.0e+00   group table 0.0e+00
+    T_m = 300 K  L =    30 nm  G5c:  k 0.0e+00   R 0.0e+00   group table 0.0e+00
+    T_m = 300 K  L =    30 nm  G6c:  k 0.0e+00   R 0.0e+00   group table 0.0e+00
+    T_m = 300 K  L =   100 nm  G5c:  k 0.0e+00   R 0.0e+00   group table 0.0e+00
+    T_m = 300 K  L =   100 nm  G6c:  k 0.0e+00   R 0.0e+00   group table 0.0e+00
+    T_m = 300 K  L =   150 nm  G5c:  k 0.0e+00   R 0.0e+00   group table 0.0e+00
+    T_m = 300 K  L =   150 nm  G6c:  k 0.0e+00   R 0.0e+00   group table 0.0e+00
+    T_m = 300 K  L =   200 nm  G5c:  k 0.0e+00   R 0.0e+00   group table 0.0e+00
+    T_m = 300 K  L =   200 nm  G6c:  k 0.0e+00   R 0.0e+00   group table 0.0e+00
+    T_m = 700 K  L =    50 nm  G5c:  k 0.0e+00   R 0.0e+00   group table 0.0e+00
+    T_m = 700 K  L =    50 nm  G6c:  k 0.0e+00   R 0.0e+00   group table 0.0e+00
+    ref     map (G6c, 100 nm): R_2nd 0.0e+00 (of 0.1446 %), density per cell 0.0e+00
+    centred map (G6c, 100 nm): R_2nd 0.0e+00 (of 0.1446 %), density per cell 0.0e+00
+    PASS  largest difference 0.0e+00 (limit 1e-06), group tables 0.0e+00 (limit 1e-12), maps ok
+
+A3  centred control (x_p = 0.50 L, G6c, 300 K, 100 nm)
+    PASS  N_d =  8: R +0.000216 %  R_2nd +0.000217 %  (limit 0.002 %)
+    PASS  N_d = 16: R +0.000214 %  R_2nd +0.000215 %  (limit 0.002 %)
+    PASS  N_d = 32: R +0.000237 %  R_2nd +0.000238 %  (limit 0.002 %)
+
+ND  two-level h -> 0 values; ratios to N_d = 32
+ T_m     L  N_d      R (%)   k (W/mK)      R_MFP        R_C   R/R32-1   k/k32-1  G5c R/R32-1  G6c R/R32-1
+ 300    10    8   0.066390     5.4491   0.061356   0.005158    -2.66%    +0.52%       -2.25%       -2.37%
+ 300    10   16   0.068565     5.4186   0.062760   0.005930    +0.53%    -0.04%       +0.57%       +0.56%
+ 300    10   32   0.068202     5.4210   0.062535   0.005791    +0.00%    +0.00%       +0.00%       +0.00%
+ 300    30    8   0.106699    13.2244   0.099523   0.007403    -1.68%    +0.39%       -1.06%       -1.24%
+ 300    30   16   0.109673    13.1724   0.101758   0.008149    +1.06%    -0.00%       +0.99%       +1.01%
+ 300    30   32   0.108521    13.1730   0.100886   0.007864    +0.00%    +0.00%       +0.00%       +0.00%
+ 300   100    8   0.146219    29.2985   0.138492   0.008034    -0.37%    +0.34%       +0.13%       -0.02%
+ 300   100   16   0.148873    29.2014   0.140601   0.008582    +1.44%    +0.01%       +0.94%       +1.09%
+ 300   100   32   0.146761    29.1998   0.138684   0.008382    +0.00%    +0.00%       +0.00%       +0.00%
+ 300   150    8   0.147652    36.2830   0.140255   0.007673    -0.37%    +0.33%       +0.36%       +0.14%
+ 300   150   16   0.149912    36.1597   0.141909   0.008274    +1.16%    -0.01%       +0.65%       +0.80%
+ 300   150   32   0.148198    36.1620   0.140358   0.008109    +0.00%    +0.00%       +0.00%       +0.00%
+ 300   200    8   0.143248    41.4969   0.136222   0.007270    -0.61%    +0.33%       +0.52%       +0.17%
+ 300   200   16   0.145541    41.3523   0.137846   0.007941    +0.98%    -0.02%       +0.45%       +0.61%
+ 300   200   32   0.144131    41.3598   0.136594   0.007783    +0.00%    +0.00%       +0.00%       +0.00%
+ 150   300    8   0.409882    63.3633   0.374856   0.038480    -0.58%    +0.35%       +0.10%       -0.11%
+ 150   300   32   0.412288    63.1434   0.375095   0.040656    +0.00%    +0.00%       +0.00%       +0.00%
+ 700    50    8   0.052044    14.6402   0.051378   0.000688    -0.27%    +0.33%       +0.17%       +0.03%
+ 700    50   32   0.052186    14.5918   0.051485   0.000722    +0.00%    +0.00%       +0.00%       +0.00%
+
+ND  FAIL  largest |R(8)/R(32) - 1| = 2.66 % (limit 2 %), largest |k(8)/k(32) - 1| = 0.52 % (limit 1 %)
+    -> 8 directions do NOT suffice; the sequence is not converged at 32 directions
+    observed angular order of R (main points): 10 nm: not monotone, 30 nm: not monotone, 100 nm: not monotone, 150 nm: not monotone, 200 nm: not monotone
+
+Reported: reference check with N_d = 64 (G5c, 300 K, 30 nm, same mesh)
+    N_d =  8: R/R64 - 1 = -0.72 %   k/k64 - 1 = +0.417 %
+    N_d = 16: R/R64 - 1 = +1.34 %   k/k64 - 1 = +0.062 %
+    N_d = 32: R/R64 - 1 = +0.34 %   k/k64 - 1 = +0.018 %
+    N_d = 64: R +0.106860 %  k 13.2580 W/mK
+
+Reported: 300 K maximum (parabola in ln L through 100, 150, 200 nm)
+    N_d =  8: L* = 130.7 nm, R_max = 0.14817 %
+    N_d = 16: L* = 128.8 nm, R_max = 0.15051 %
+    N_d = 32: L* = 131.3 nm, R_max = 0.14865 %
+
+Reported: maps (reference design, G6c, 300 K, 100 nm)
+    N_d =  8: L2 difference to N_d = 32: full   8.30 %, MFP   7.80 %, C  12.72 %;  hot half -0.569 %, cold half +0.709 %;  R_2nd +0.144593 %
+    N_d = 16: L2 difference to N_d = 32: full   2.50 %, MFP   2.26 %, C   4.81 %;  hot half -0.563 %, cold half +0.705 %;  R_2nd +0.146196 %
+    N_d = 32: L2 difference to N_d = 32: full   0.00 %, MFP   0.00 %, C   0.00 %;  hot half -0.564 %, cold half +0.704 %;  R_2nd +0.144620 %
+
+written /home/ubuntu/p6_tempmap/work/angular/angular_summary.json and angular_summary.csv
+SUMMARY: machine rules A0, A3, A4 PASSED | 8 directions do NOT suffice; the sequence is not converged at 32 directions

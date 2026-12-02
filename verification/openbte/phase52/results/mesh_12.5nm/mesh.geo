@@ -1,0 +1,17 @@
+h=12.5;
+Point(1) = {-50.0,-50.0,0,h};
+Point(2) = {-50.0,50.0,0,h};
+Point(3) = {50.0,50.0,0,h};
+Point(4) = {50.0,-50.0,0,h};
+Line(1) = {1,2};
+Line(2) = {2,3};
+Line(3) = {3,4};
+Line(4) = {4,1};
+Line Loop(1) = {1,2,3,4};
+Plane Surface(1) = {1};
+Physical Surface("Bulk") = {1};
+Physical Line("Hot") = {1};
+Physical Line("Cold") = {3};
+Periodic Line{4} = {-2};
+Physical Line("Periodic_y_a") = {4};
+Physical Line("Periodic_y_b") = {2};

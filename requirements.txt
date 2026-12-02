@@ -1,0 +1,7 @@
+# Versions used for every production run (Python 3.11 / 3.12). The figure scripts give identical
+# numbers and tables with newer versions; see the README for the matplotlib versions of the figures.
+numpy==2.1.3
+scipy==1.16.3
+matplotlib==3.9.2
+# Only needed to generate new meshes; all production meshes are archived (docs/REPRODUCE.md).
+gmsh==4.13.1

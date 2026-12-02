@@ -1,0 +1,50 @@
+p6_arrange_figures.py version 4; source ../../archives/p6_arrange_results.zip md5 35d9273b766798aba8a71f1928227d06
+
+PUBLISHED STRUCTURES (gray model, their convention kF/kR - 1, %)
+  structure            gap  N_d   G4s      G5s      h->0     kappa_F(h->0)  MC    ratio   cells G4s/G5s
+  Basic               100   32    2.005    2.011    2.027     104.89       18   0.113   35330/68650
+  Basic               200   32    1.097    1.110    1.145     104.27       11   0.104   35292/68784
+  Compressed          100   32    2.308    2.315    2.332     107.78       28   0.083   35080/68494
+  Compressed          200   32    1.415    1.424    1.446     107.29       20   0.072   35066/68612
+  Staggered           100   32    1.973    1.975    1.980     103.73       35   0.057   35196/68754
+  Staggered           200   32    1.087    1.089    1.093     103.26       24   0.046   35236/68748
+  Compr.-staggered    100   32    2.405    2.410    2.422      57.55       44   0.055   33372/65324
+  Compr.-staggered    200   32    1.642    1.648    1.663      58.01       31   0.054   33470/65210
+  Right triangle      100   16    2.342    2.355    2.388     128.39       22   0.109   155599/302941
+  Triangle            100   16    2.287    2.296    2.318     129.16       45   0.052   155511/303213
+  rank correlation with the Monte Carlo values (I4): +0.455; ratio range 0.046-0.113
+  sensitivity basic, x to the pore centre (G5s, 32 dir.): 2.239 % vs basic 2.011 % (+11.3 %)
+  sensitivity basic, four rows per 500 nm (G4s, 16 dir.): 1.857 % vs basic 2.148 % (-13.6 %)
+
+DIRECTIONS (gray, G4s): kappa_eff_F (W/mK) and R (%) for 8 / 16 / 32 / 64
+  Basic      kappa 89.45 / 103.25 / 105.88 / 106.13   R 2.4382 / 2.1033 / 1.9659 / 1.9504
+             8 vs 32: kappa -15.52 %, R +24.02 %;  16 vs 32: kappa -2.49 %, R +6.99 %;  32 vs 64: kappa -0.23 %, R +0.80 %
+  Staggered  kappa 116.70 / 103.53 / 104.27 / 104.24   R 1.5287 / 1.9872 / 1.9349 / 1.9383
+             8 vs 32: kappa +11.91 %, R -20.99 %;  16 vs 32: kappa -0.71 %, R +2.70 %;  32 vs 64: kappa +0.04 %, R -0.18 %
+
+SERIES (gray, G5s, 32 dir.): R(1) = +0.48748 %, R(2)/R(1) = 0.8196, R(4)/R(1) = 0.5695  (1/N: 0.5, 0.25)
+MIRROR CONTROL gray_S1_G5s_nd32: R = -3.74e-05 %
+MIRROR CONTROL S1: R = -2.26e-04 %
+LARGEST |R_C_only| of the gray cases (heat-capacity channel): 1.7e-11 %
+LARGEST |R_2nd/R - 1| of the gray cases with |R| >= 0.01 % (second-order formula vs exact): 2.65e-02
+RULES of p6_arrange summary: T3 PASS, T4 PASS, T5 PASS, S1 PASS, S1g PASS, ND PASS, C FAIL
+MAPS: |J|/Jbar colour range 1/4-4; r_c range +-5 % per (100 nm)^2
+MESH (G5s): basic 68650 triangles; median edge 0.49 nm within 1 nm of a wall, 2.50 nm beyond 40 nm; compr.-staggered neck 12.50 nm = 22 median elements
+
+SILICON (stage 2: log8, 37 groups, 300 K; 16 directions; R in %, ours, their convention in brackets)
+  Basic      G4s 0.49228  G5s 0.49589 (+0.73 %)  h->0 0.50507 (0.50763)  kappa F/R 49.35/49.10  gray 16 dir. 2.16672  Si/gray 0.2331  MFP channel 91.4 %  MC 18 % = 35 x silicon
+  Staggered  G4s 0.47683  G5s 0.47933 (+0.52 %)  h->0 0.48561 (0.48798)  kappa F/R 49.51/49.27  gray 16 dir. 2.02743  Si/gray 0.2395  MFP channel 91.4 %  MC 35 % = 72 x silicon
+  single cell (G5s): Si 0.14456, gray 0.49529, ratio 0.2919
+  series (G5s): R(1) 0.14456; Si R(2)/R(1) 0.7827, R(4)/R(1) 0.5314; gray 16 dir. 0.8515, 0.6215
+  table row: One cell ($L_x=H=100$~nm)    Si/gray 0.2919  kappa_F 29.71  MFP channel 94.4 %
+  table row: Two cells in series          Si/gray 0.2683  kappa_F 35.95  MFP channel 92.9 %
+  table row: Four cells in series         Si/gray 0.2495  kappa_F 39.95  MFP channel 91.8 %
+  table row: Basic, $x=100$~nm            Si/gray 0.2331  kappa_F 49.35  MFP channel 91.4 %
+  table row: Staggered, $x=100$~nm        Si/gray 0.2395  kappa_F 49.51  MFP channel 91.4 %
+  angular A100: q Si (G1s) +2.78 %, gray (G1s) +4.05 %, s 0.688; gray h->0 +9.08 % -> Si +6.25 %, R(32 dir.) 0.4754; gray trend G1s +4.05, G2s +5.50, G4s +6.99, G5s +7.58
+  angular C100: q Si (G1s) +1.25 %, gray (G1s) +1.50 %, s 0.833; gray h->0 +4.40 % -> Si +3.66 %, R(32 dir.) 0.4684; gray trend G1s +1.50, G2s +1.81, G4s +2.70, G5s +3.19
+  maps Si_A100_G5s_nd16: x < 450 nm -0.921 %, x > 450 nm +1.396 %, sum |r_c| 2.517, net +0.4976 (net/sum 0.198); T 309.72 -> 296.60 -> 290.26 K; |J| max 1.93 x mean
+  maps Si_C100_G5s_nd16: x < 450 nm -0.935 %, x > 450 nm +1.394 %, sum |r_c| 2.546, net +0.4809 (net/sum 0.189); T 309.71 -> 296.58 -> 290.26 K; |J| max 1.95 x mean
+  maps Si_N4_G5s_nd16: x < 200 nm -0.900 %, x > 200 nm +0.971 %, sum |r_c| 1.888, net +0.0770 (net/sum 0.041); T 309.42 -> 299.90 -> 290.58 K; |J| max 1.45 x mean
+  RULES of p6_arrange stage 2: V3_T4 PASS, V3_gray_A100_G4s_nd16 PASS, NDV PASS, C2 PASS, E2_A100 PASS, E2_C100 PASS
+  silicon maps (S7): |J|/Jbar 1/4-4; r_c +-2 % per (100 nm)^2

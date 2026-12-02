@@ -1,0 +1,19 @@
+{
+  "bias": "reverse",
+  "mesh": "G5_nested",
+  "n_outer": 9,
+  "accepted": true,
+  "final": {
+    "max_residual_K": 1.780451341915068e-10,
+    "rms_residual_K": 3.1275427212493464e-12,
+    "relative_contact_mismatch": 1.881451073761527e-09,
+    "bound_violation_K": 0.0,
+    "collision_closure_rel": 1.5661000768112812e-15,
+    "face_balance_rel": 4.782759258797642e-17,
+    "J_left_W_m2": -7561338688.988076,
+    "J_right_W_m2": -7561338674.761787,
+    "k_provisional_W_mK": 37.80669340937466
+  },
+  "source_fingerprint": "1060533503c638d0d5bbb6cca4b5dabb3511cc5944850a339e6eab19de9b8303",
+  "k_accepted_W_mK": 37.80669340937466
+}

@@ -1,0 +1,58 @@
+{
+  "source_archive": "Paper6_Phase54_Colab_Results.zip",
+  "scope": "linear 300 K, four group, 566-triangle porous, 1 K bias; no FCT, no nonlinear rectification",
+  "mesh_elements": 566,
+  "mesh_nodes": 329,
+  "solid_area_nm2": 8982.123980236907,
+  "actual_porosity_fraction": 0.10178760197630932,
+  "input_k_values_W_mK": {
+    "frozen_phase28": 41.38855847462588,
+    "openbte_groupwise": 41.388558502855204,
+    "openbte_common": 41.618202809698886
+  },
+  "cross_code": {
+    "relative_contact_difference_percent": 6.820561893050581e-08,
+    "T_Linf_K": 2.40476610846585e-10,
+    "frozen_relative_contact_current_mismatch": 1.2961113475536773e-15,
+    "frozen_max_equation_residual": 4.996003610813204e-16
+  },
+  "wall_model_difference": {
+    "contact_delta_k_W_mK": 0.22964430684368153,
+    "contact_relative_to_groupwise_percent": 0.5548497342033221,
+    "temperature_Linf_K": 0.016036591176171844,
+    "temperature_area_rms_K": 0.004233332899472683,
+    "temperature_area_mean_abs_K": 0.0033377715041595936,
+    "volume_flux_delta_k_W_mK": 0.2963107086160477
+  },
+  "contact_vs_cell_estimators": {
+    "common": {
+      "contact_W_mK": 41.618202809698886,
+      "cell_average_W_mK": 40.35369627354106,
+      "difference_W_mK": 1.2645065361578247,
+      "relative_to_cell_percent": 3.133558144429349
+    },
+    "groupwise": {
+      "contact_W_mK": 41.388558502855204,
+      "cell_average_W_mK": 40.05738556492501,
+      "difference_W_mK": 1.3311729379301909,
+      "relative_to_cell_percent": 3.3231648025870975
+    }
+  },
+  "iteration_logs": {
+    "openbte_common_wall": {
+      "count": 200,
+      "final_iteration": 200,
+      "final_temperature_norm_change": 1.174444e-11,
+      "passed_requested_rtol_1e_minus_11": false,
+      "hit_iteration_cap": true
+    },
+    "openbte_groupwise_wall": {
+      "count": 200,
+      "final_iteration": 200,
+      "final_temperature_norm_change": 1.430168e-11,
+      "passed_requested_rtol_1e_minus_11": false,
+      "hit_iteration_cap": true
+    }
+  },
+  "interpretation": "Discretization/cross-code validation only; nonlinear/continuum accuracy not demonstrated"
+}

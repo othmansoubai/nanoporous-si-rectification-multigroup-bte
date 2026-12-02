@@ -1,0 +1,126 @@
+p6_figures.py version 9  python 3.13.18  numpy 2.5.3
+script md5 eadbc82b765cd332015c59ba9045ff77
+F0/F9  angular check (AWS run of 26 Nov 2026): input
+    angular_summary.json           f9f91e52df2851b683103d48d290e766  as recorded
+F0/F10 temperature and heat-flux fields (AWS run of 26 Nov 2026)
+    fields_summary.json            0a06fc69deefb2a3984735d927354a45  as recorded
+    F10a three cases, rules F1 (reproduction) and F2 (energy) passed in the run  PASS
+    F10b R of the three cases vs the run printout 3.5e-07  PASS
+    F10c the three cases use the production G6c mesh (19995 triangles)  PASS
+    F10d forward and reverse conductances = the angular runs (same states): 0.0e+00  PASS
+F0/F7  converged spectrum (AWS run of 23-24 Nov 2026)
+    groups_summary.json            63fe202ae235631c71ca12ec0f69070d  as recorded
+    specmap_summary.json           8a45ba8a58b00342909cb3db4be3633f  as recorded
+    F7a  group runs 108 (108 converged), map runs 284 (284 converged)  PASS
+    F7b  converged scheme log8, nine points, largest log16/log8 difference 0.28 %  PASS
+    F7c  scheme log8, not converged 0, 12 maxima, R_max at 150/300/700 K vs run printout 3.2e-06  PASS
+    F7d  maxima reproduced from specmap_map.csv: largest difference 1.2e-14  PASS
+    F7e  bulk conductivity vs materials summary 0.004 W/mK; groups per map run 36-39  PASS
+    Fig_model: groups per T_m 150:39, 200:39, 250:37, 300:37, 350:38, 400:37, 450:37, 500:38, 550:37, 600:36, 650:37, 700:37
+    Fig_model (b): 50 % crossing of the group curve vs Lambda_50 of Table 3 (nm): 150 K 2825/3231, 300 K 265/305, 500 K 107/123, 700 K 67/78
+    Fig_model (c, d): G6c mesh 19995 triangles; median element size 0.0032 L within 0.01 L of the wall, 0.0157 L beyond 0.1 L
+    Fig_groups: largest error over the nine points (R / k, %): q4 148.4 / 98.9; q8 143.6 / 58.2; q16 111.6 / 33.1; log2 4.8 / 4.9; log4 1.1 / 1.1; log16 0.2 / 0.3
+    Fig_sizemap: (R/dT)/(R/dT)_20K = 5 K 1.0016, 10 K 1.0010, 20 K 1.0000, 40 K 0.9980, 60 K 0.9960, 80 K 0.9952, 90 K 0.9963; full / second order - 1 = -0.05 %, -0.11 %, -0.21 %, -0.41 %, -0.60 %, -0.69 %, -0.58 %
+    Table 2 (300 K): L, R_inf +/- err (levels), MFP %, C %, S, S four groups, R four groups, independent / coupled
+          5  0.0474 +/- 0.0010 (2)   93.2   6.8  0.018    -       -    1.063
+          7  0.0560 +/- 0.0012 (2)   92.6   7.4  0.025  0.042  0.1110  1.073
+         10  0.0664 +/- 0.0014 (2)   92.3   7.7  0.034  0.057  0.1357  1.083
+         15  0.0799 +/- 0.0016 (2)   92.3   7.7  0.048  0.078  0.1609  1.088
+         20  0.0905 +/- 0.0019 (2)   92.5   7.5  0.060  0.096  0.1736  1.086
+         30  0.1067 +/- 0.0022 (2)   93.0   7.0  0.082  0.126  0.1800  1.077
+         50  0.1271 +/- 0.0026 (2)   93.7   6.3  0.119  0.168  0.1661  1.057
+         70  0.1384 +/- 0.0028 (2)   94.1   5.9  0.148  0.198  0.1470  1.041
+        100  0.1463 +/- 0.0007 (3)   94.4   5.6  0.183  0.232  0.1242  1.024
+        150  0.1480 +/- 0.0008 (3)   94.7   5.3  0.226  0.273  0.1023  1.010
+        200  0.1439 +/- 0.0008 (3)   94.8   5.2  0.258  0.303  0.0915  1.006
+        300  0.1305 +/- 0.0027 (2)   94.9   5.1  0.305    -       -    1.018
+    Table 3: T_m, kappa_bulk, Lambda_50, L*, R_max, per K, R(100 nm), four groups L*, R_max, independent L*, R_max, MFP % at the peak, Newton vs 2nd order (G7c, max)
+      150   468.8   3230.6   395.9  0.4158  0.02079  0.3000   97.1  0.5880   399.1  0.4120   91.6  0.84
+      200   283.0   1024.4   249.6  0.2751  0.01376  0.2377   53.7  0.3654   237.7  0.2722   92.4  0.50
+      250   203.8    476.5   174.8  0.1948  0.00974  0.1842   37.3  0.2453   158.9  0.1949   93.5  0.33
+      300   160.5    304.7   132.5  0.1485  0.00742  0.1463   29.0  0.1800   122.6  0.1506   94.7  0.21
+      350   133.1    220.8   106.3  0.1197  0.00598  0.1196   23.8  0.1410    97.4  0.1228   95.6  0.16
+      400   114.1    174.3    89.0  0.1005  0.00502  0.1002   20.3  0.1159    79.6  0.1038   96.4  0.12
+      450   100.1    144.0    76.6  0.0866  0.00433  0.0855   17.8  0.0984    68.9  0.0901   97.0  0.10
+      500    89.3    122.8    67.4  0.0764  0.00382  0.0742   15.8  0.0857    61.5  0.0797   97.5  0.08
+      550    80.7    107.0    60.5  0.0683  0.00342  0.0651   14.3  0.0761    54.8  0.0716   97.9  0.07
+      600    73.6     95.1    54.6  0.0618  0.00309     -     13.0  0.0685    48.8  0.0650   98.2  0.06
+      650    67.7     86.0    49.9  0.0566  0.00283     -     12.0  0.0623    44.8  0.0596   98.4  0.05
+      700    62.7     78.3    46.1  0.0522  0.00261     -     11.1  0.0572    41.1  0.0551   98.6  0.05
+F0/F8  converged design scan and maps (AWS run of 24-25 Nov 2026)
+    specdesign_summary.json        35919556b4908e35b033edf2120e3cbb  as recorded
+    F8a  scan 140, G7c 16 (156 converged in all), maps 4, fields 4  PASS
+    F8b  S1 for the four scans, M1/M2 for the four maps, M3 for the centred maps  PASS
+    F8c  best converged verified designs vs run printout 1.4e-06  PASS
+    F8d  four-group verified maxima vs Stage 3 (Colab, 11 Nov) 4.5e-05  PASS
+    F8e  converged map = p6_specmap second-order value at (300 K, 100 nm, G6c): 0.0e+00  PASS
+    Fig_density_map: hot half -0.5690 %, cold half +0.7089 %, totals off-centre pore +0.1399 %, centred pore +0.0001 %; shares 94.4, 5.6, -3.6, 90.4, 13.1, 0.1, 0.0 %; colour ranges +/-3.5, +/-0.34 (heat-capacity channel; largest value 0.70 next to the contacts)
+    Fig_design: best verified converged design at 30 nm: x_p 0.20, r 0.14, R = 0.18395 %
+    Fig_design: best verified converged design at 100 nm: x_p 0.25, r 0.18, R = 0.24576 %
+      conv L    30  x_p 0.15 r 0.10  G6c 0.16686  G7c 0.16683  h->0 0.16674  MFP 92.9 %
+      conv L    30  x_p 0.20 r 0.14  G6c 0.18387  G7c 0.18389  h->0 0.18395  MFP 92.9 %
+      conv L    30  x_p 0.25 r 0.18  G6c 0.17803  G7c 0.17821  h->0 0.17866  MFP 92.7 %
+      conv L    30  x_p 0.35 r 0.18  G6c 0.10627  G7c 0.10629  h->0 0.10634  MFP 93.0 %  (reference)
+      conv L   100  x_p 0.20 r 0.14  G6c 0.24048  G7c 0.24151  h->0 0.24414  MFP 94.0 %
+      conv L   100  x_p 0.25 r 0.18  G6c 0.24086  G7c 0.24224  h->0 0.24576  MFP 94.0 %
+      conv L   100  x_p 0.30 r 0.26  G6c 0.23094  G7c 0.23220  h->0 0.23541  MFP 93.6 %
+      conv L   100  x_p 0.35 r 0.18  G6c 0.14429  G7c 0.14491  h->0 0.14648  MFP 94.4 %  (reference)
+      q4   L    30  x_p 0.15 r 0.10  G6c 0.26076  G7c 0.26202  h->0 0.26521  MFP 98.8 %
+      q4   L    30  x_p 0.20 r 0.14  G6c 0.29943  G7c 0.29991  h->0 0.30113  MFP 98.8 %
+      q4   L    30  x_p 0.25 r 0.18  G6c 0.30319  G7c 0.30413  h->0 0.30654  MFP 98.9 %
+      q4   L    30  x_p 0.35 r 0.18  G6c 0.17815  G7c 0.17830  h->0 0.17867  MFP 98.9 %  (reference)
+      q4   L   100  x_p 0.20 r 0.14  G6c 0.21231  G7c 0.21468  h->0 0.22071  MFP 93.3 %
+      q4   L   100  x_p 0.25 r 0.18  G6c 0.21320  G7c 0.21610  h->0 0.22351  MFP 93.4 %
+      q4   L   100  x_p 0.30 r 0.26  G6c 0.22305  G7c 0.22559  h->0 0.23205  MFP 94.1 %
+      q4   L   100  x_p 0.35 r 0.18  G6c 0.12147  G7c 0.12289  h->0 0.12651  MFP 93.1 %  (reference)
+    conv_L30: slopes 0.10 0.477, 0.14 0.612, 0.18 0.710, 0.22 0.765, 0.26 0.780, 0.30 0.754; law residual 1.3 %; best 0.18387 at x_p 0.2, r 0.14; reference 0.10627
+    conv_L100: slopes 0.10 0.608, 0.14 0.804, 0.18 0.963, 0.22 1.079, 0.26 1.148, 0.30 1.159; law residual 2.6 %; best 0.24086 at x_p 0.25, r 0.18; reference 0.14429
+    q4_L30: slopes 0.10 0.737, 0.14 0.987, 0.18 1.202, 0.22 1.375, 0.26 1.496, 0.30 1.524; law residual 3.9 %; best 0.30319 at x_p 0.25, r 0.18; reference 0.17815
+    q4_L100: slopes 0.10 0.518, 0.14 0.690, 0.18 0.834, 0.22 0.955, 0.26 1.085, 0.30 1.169; law residual 6.9 %; best 0.22305 at x_p 0.3, r 0.26; reference 0.12147
+F9   angular check: checks
+    F9a  42 runs, all converged; rules A0 (reproduction), A3 (symmetry), A4 passed  PASS
+    F9b  largest |R8/R32 - 1| = 2.66 %, |k8/k32 - 1| = 0.52 %, verdict as printed by the run  PASS
+    F9c  two-level h -> 0 values recomputed from the run files: largest difference 1.2e-15  PASS
+    F9d  the 14 runs with 8 directions = the converged-map runs (p6_specmap): 0.0e+00  PASS
+    R and kappa (h -> 0) relative to 32 directions: T_m, L, N_d, dR %, dk %, dR on G5c %, on G6c %
+      300    10   8   -2.66  +0.52   -2.25  -2.37
+      300    10  16   +0.53  -0.04   +0.57  +0.56
+      300    10  32   +0.00  +0.00   +0.00  +0.00
+      300    30   8   -1.68  +0.39   -1.06  -1.24
+      300    30  16   +1.06  -0.00   +0.99  +1.01
+      300    30  32   +0.00  +0.00   +0.00  +0.00
+      300   100   8   -0.37  +0.34   +0.13  -0.02
+      300   100  16   +1.44  +0.01   +0.94  +1.09
+      300   100  32   +0.00  +0.00   +0.00  +0.00
+      300   150   8   -0.37  +0.33   +0.36  +0.14
+      300   150  16   +1.16  -0.01   +0.65  +0.80
+      300   150  32   +0.00  +0.00   +0.00  +0.00
+      300   200   8   -0.61  +0.33   +0.52  +0.17
+      300   200  16   +0.98  -0.02   +0.45  +0.61
+      300   200  32   +0.00  +0.00   +0.00  +0.00
+      150   300   8   -0.58  +0.35   +0.10  -0.11
+      150   300  32   +0.00  +0.00   +0.00  +0.00
+      700    50   8   -0.27  +0.33   +0.17  +0.03
+      700    50  32   +0.00  +0.00   +0.00  +0.00
+    Fig_angular: maps 8 vs 32 directions (L2): r_c 8.3 %, T_Lambda - T (1-10 um) 44.1 %; colour ranges +/-3.5, +/-4.5 K
+    N_d = 64 check (G5c, 300 K, 30 nm): R(8)/R(64) - 1 = -0.72 %, R(16)/R(64) - 1 = +1.34 %, R(32)/R(64) - 1 = +0.34 %
+    300 K maximum: N_d = 8: L* 130.7 nm, R_max 0.14817 %; N_d = 16: L* 128.8 nm, R_max 0.15051 %; N_d = 32: L* 131.3 nm, R_max 0.14865 %
+F10  fields: figure and table
+      30_8   forward k 13.2913  k_cells -0.74 %  T 291.940-308.654 K  jumps 2.263 / 2.268 K
+      30_8   reverse k 13.2772  k_cells -0.75 %  T 291.371-308.099 K  jumps 2.299 / 2.229 K
+      100_8  forward k 29.6522  k_cells -1.56 %  T 291.301-309.109 K  jumps 1.619 / 1.639 K
+      100_8  reverse k 29.6095  k_cells -1.57 %  T 290.902-308.716 K  jumps 1.631 / 1.624 K
+      100_32 forward k 29.5544  k_cells -1.54 %  T 291.367-308.982 K  jumps 1.650 / 1.671 K
+      100_32 reverse k 29.5117  k_cells -1.55 %  T 291.033-308.652 K  jumps 1.662 / 1.656 K
+    Fig_fields: T 291.367-308.982 K (100 nm, 32 directions); colour ranges +/-4.5 K (1-10 um), +/-1.0 K (10-100 nm); profiles 8 vs 32 directions at 100 nm: bands 0.261 K, T 0.055 K
+      100_32: T 308.31 -> 291.69 K; phonons 1-10 um 305.14 -> 294.94 K (first and last bin of x)
+      30_8: T 307.70 -> 292.28 K; phonons 1-10 um 304.80 -> 295.19 K (first and last bin of x)
+F0/F4  adjoint run (gray kernel)
+    kernel_adjoint.csv             ee87b7bd0a107d3a8f5d067fb5972ea6  as recorded
+    kernel_superposition.json      469f9828ef98299e12a556171567dd78  as recorded
+    maps_summary.json              6a818d0eb399297732b03caf7d27e91c  as recorded
+    maps R_2nd vs reference 4.7e-07; kernel minimum -2.3288 at Kn 0.5  PASS
+    Fig_kernel_adjoint: ballistic K*Kn = -4.737, S*Kn = 0.3785; band Kn 0.1-1 carries 90.4 % of the MFP channel at 100 nm
+
+written in p6_figures_out: Fig_model, Fig_groups, Fig_sizemap, Fig_tempmap, Fig_density_map, Fig_design, Fig_angular, Fig_fields, Fig_kernel_adjoint
+ALL CHECKS PASSED

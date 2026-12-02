@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper (preferred citation)."
+title: "Geometric thermal rectification in nanoporous silicon: nonlinear multigroup phonon BTE code and data"
+type: software
+version: "1.0.0"
+date-released: "2026-12-01"
+license: MIT
+repository-code: "https://github.com/othmansoubai/nanoporous-si-rectification-multigroup-bte"
+authors:
+  - family-names: Soubai
+    given-names: Othman
+    affiliation: "ELLIT Lab, EST Tetouan, Abdelmalek Essaadi University, Morocco"
+    email: othman.soubai@etu.uae.ac.ma
+  - family-names: Abouelhanoune
+    given-names: Younes
+    affiliation: "ELLIT Lab, EST Tetouan, Abdelmalek Essaadi University, Morocco"
+  - family-names: Taibi
+    given-names: Mohammed
+    affiliation: "ELLIT Lab, EST Tetouan, Abdelmalek Essaadi University, Morocco"
+keywords:
+  - thermal rectification
+  - phonon Boltzmann transport equation
+  - nanoporous silicon
+  - thermal diode
+  - discrete ordinates
+preferred-citation:
+  type: article
+  title: "How Large Can Geometric Thermal Rectification in Nanoporous Silicon Be? Bounds, Mechanism and a Reconciliation of Published Values from Nonlinear Phonon Boltzmann Transport"
+  authors:
+    - family-names: Soubai
+      given-names: Othman
+    - family-names: Abouelhanoune
+      given-names: Younes
+    - family-names: Taibi
+      given-names: Mohammed
+  year: 2026
+  notes: "Submitted."

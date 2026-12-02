@@ -1,0 +1,21 @@
+{
+  "mesh_step_nominal_nm": 25.0,
+  "mesh_triangles": 44,
+  "mesh_nodes": 31,
+  "n_phi": 8,
+  "kappa_bulk_input_W_mK": 160.47648578043092,
+  "kappa_fourier_cold_reconstructed_W_mK": 160.47648573707696,
+  "kappa_fourier_hot_reconstructed_W_mK": 160.47648573707704,
+  "openbte_kappa_cold_contact_W_mK": 63.41104333705431,
+  "openbte_kappa_cell_flux_W_mK": 47.16330589518637,
+  "frozen_phase28_kappa_W_mK": 63.411043969976184,
+  "frozen_phase28_contact_mismatch": 5.639835685746997e-16,
+  "frozen_phase28_max_energy_closure": 1.295750768644634e-16,
+  "frozen_phase28_max_matrix_residual": 2.7755575615628914e-16,
+  "same_mesh_openbte_minus_phase28_contact_percent": -9.981256154922846e-07,
+  "same_mesh_openbte_vs_phase28_collision_temp_Linf_K": 4.6285447306490535e-09,
+  "openbte_contact_minus_cell_flux_percent": 34.449954543000416,
+  "seconds_total": 0.8565324219998729,
+  "qualified_status": "linear pore-free 300K surrogate only; not nonlinear rectification validation",
+  "openbte_iteration_limitation": "OpenBTE 3.0.16 checks scalar temperature norm update, not full transport residual"
+}

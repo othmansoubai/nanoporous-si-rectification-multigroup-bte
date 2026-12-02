@@ -1,0 +1,22 @@
+{
+  "method": "exact",
+  "cells": 384,
+  "n_phi": 8,
+  "kappa_left_W_mK": 50.77441975882862,
+  "kappa_right_W_mK": 50.77441975882865,
+  "contact_mismatch_relative": 5.597643373455202e-16,
+  "group_contact_kappa_W_mK": [
+    33.4608840676486,
+    13.42021863259889,
+    3.5269844467943177,
+    0.36633261178684823
+  ],
+  "collision_closure_K": 0.0,
+  "iterations": 87,
+  "final_max_update_K": 1.831590434875352e-12,
+  "bulk_discrete_W_mK": 160.47648578043092,
+  "temperature_extrema_K": [
+    -0.4034312551556091,
+    0.4034312551556091
+  ]
+}

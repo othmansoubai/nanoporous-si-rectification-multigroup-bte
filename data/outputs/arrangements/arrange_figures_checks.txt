@@ -1,0 +1,28 @@
+p6_arrange_figures.py version 4: ../../archives/p6_arrange_results.zip (md5 35d9273b766798aba8a71f1928227d06)
+      expected missing: gray_G100_G4s_nd16 (SuperLU could not store the factors (3.7 million unknowns))
+      expected missing: gray_G100_G5s_nd16 (SuperLU could not store the factors (7.2 million unknowns))
+F1  PASS  40/40 case files (+ 2 expected missing), 6/6 field files, summary yes, table yes
+F2  PASS  converged with residual <= 1e-10: 40/40
+F3  PASS  R, convention of Chakraborty et al. and kappa_eff recomputed: largest relative difference 0.0e+00 (-)
+F4  PASS  h -> 0 recomputed vs table_arrange.csv: largest difference 1.1e-13; published values identical: True; rows 10
+      gray_A100_G5s_nd32     density sum 2.2e-15, T in [290.8153, 309.1806] K, flux/kF - 1 = +6.11e-03  PASS
+      gray_C100_G5s_nd32     density sum 5.1e-15, T in [290.8141, 309.1885] K, flux/kF - 1 = +5.90e-03  PASS
+      gray_D100_G5s_nd32     density sum 1.0e-14, T in [290.4406, 309.5537] K, flux/kF - 1 = +5.72e-03  PASS
+      gray_E100_G5s_nd16     density sum 1.3e-15, T in [290.9322, 309.0553] K, flux/kF - 1 = +6.12e-03  PASS
+      gray_F100_G5s_nd16     density sum 1.3e-15, T in [290.9037, 309.0774] K, flux/kF - 1 = +6.08e-03  PASS
+      gray_N4_G5s_nd32       density sum 2.6e-15, T in [290.3616, 309.5930] K, flux/kF - 1 = +6.57e-03  PASS
+F5  PASS  field files consistent with their cases
+F6  PASS  pores of the published cases: number per period and radius as in p6_chak.py
+F8  PASS  published structures, |R(G5s)/R(G4s) - 1|: largest 1.2 % (A200)
+stage 2: ../../archives/p6_arrange_stage2_results.zip (md5 54593bd942adf3d3186f1af26324227c)
+G1  PASS  stage 2: 22/22 case files, 3/3 field files, summary yes, table yes
+G2  PASS  converged, residual <= 1e-10, nd_used = nd: 22/22
+G3  PASS  R, convention of Chakraborty et al. and kappa_eff recomputed: largest relative difference 0.0e+00 (-)
+G4  PASS  silicon and gray (16 dir.) h -> 0 recomputed vs table_arrange_stage2.csv: largest difference 4.3e-14; p6_arrange stage-2 rules: V3_T4 PASS, V3_gray_A100_G4s_nd16 PASS, NDV PASS, C2 PASS, E2_A100 PASS, E2_C100 PASS
+      Si_A100_G5s_nd16       density sum 2.2e-12, T in [290.2195, 309.7832] K, flux/kF - 1 = +1.69e-02  PASS
+      Si_C100_G5s_nd16       density sum 1.0e-12, T in [290.2202, 309.7824] K, flux/kF - 1 = +1.67e-02  PASS
+      Si_N4_G5s_nd16         density sum 2.3e-13, T in [290.3540, 309.6504] K, flux/kF - 1 = +1.89e-02  PASS
+G5  PASS  silicon field files consistent with their cases
+F7  PASS  figures, table and numbers written; all quoted numbers finite
+F9  PASS  mesh files against the cases that used them: 36 checked (triangle counts identical)
+ALL CHECKS PASSED
