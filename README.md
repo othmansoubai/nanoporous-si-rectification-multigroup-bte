@@ -2,9 +2,7 @@
 
 Code, input data and scripts behind the paper
 
-> O. Soubai, Y. Abouelhanoune, M. Taibi, *How Large Can Geometric Thermal Rectification in Nanoporous
-> Silicon Be? Bounds, Mechanism and a Reconciliation of Published Values from Nonlinear Phonon
-> Boltzmann Transport* (submitted, 2026).
+> O. Soubai, Y. Abouelhanoune, M. Taibi, *Geometric Thermal Rectification in Nanoporous Silicon: Bounds and Mechanisms from the Nonlinear Phonon Boltzmann Transport Equation* (manuscript, 2026).
 
 The repository contains the solver of the nonlinear multigroup phonon Boltzmann transport equation used
 in the paper, every study script exactly as it was run, the inputs, and the scripts that draw every figure
@@ -100,7 +98,7 @@ The drawings themselves depend slightly on the matplotlib version (tick placemen
 glyph rendering). The figures of the paper were drawn with matplotlib 3.11.2 for Figs. 1-8
 (`p6_figures.py`; Python 3.13, numpy 2.5.3) and with matplotlib 3.9.2 for Figs. 9-11 and S1-S3
 (`p6_arrange_figures.py`; Python 3.11, numpy 2.1.3); with these versions the regenerated figures are
-pixel-identical to the published ones.
+pixel-identical to the manuscript figures.
 
 | Paper item | Script | Inputs (result archives) | Output |
 |---|---|---|---|
