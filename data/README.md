@@ -26,8 +26,10 @@ R = 100 (kF - kR) / max(kF, kR) in %, conductivities in W/(m K), lengths in nm, 
 
 `Si_Tm<T>_tm.zip` (T_m = 150 ... 700 K, quartile groups at T_m) and `Si_Tm<T>_f300.zip` (the 300 K
 grouping at 150, 500, 700 K), from `p6_tempmap_results_phaseA.zip`. Each contains the group table on
-five temperature knots and its metadata. The converged (log-MFP) materials at 150, 300 and 700 K are in
-`solver/reference/angular/`; the others are rebuilt by `p6_specmap.py materials` (docs/REPRODUCE.md).
+five temperature knots and its metadata. The converged (log-MFP) materials for all twelve mean temperatures from 150 to 700 K are in
+[`solver/reference/angular/`](../solver/reference/angular/). The original 150, 300 and 700 K tables
+are unchanged; the other nine were regenerated from the original 32^3 phonon data. See
+[table provenance and verification](../solver/reference/angular/README_log8_tables.md).
 
 ## `outputs/` — files written by the figure and table scripts
 

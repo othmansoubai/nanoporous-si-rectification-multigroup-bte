@@ -153,6 +153,17 @@ unstructured triangles with 8-64 discrete directions; forward and reverse states
 a Schur complement on the collision temperature (one sparse LU per group plus GMRES); the second-order
 response and its adjoint give the rectification density. Rectification R = 100 (kF - kR) / max(kF, kR) %.
 
+## Additional spectral material tables (December 2026)
+
+The complete 32^3 log8 material set for T_m = 150, 200, ..., 700 K is provided in
+[`solver/reference/angular/`](solver/reference/angular/README_log8_tables.md), with a combined CSV,
+checksums and the archived T5 verification summary. The original three tables and all production
+solver files are unchanged. The exact-text reproduction test T2 failed at floating-point
+round-off level; T5 passed at all twelve temperatures. The additional validation scripts and
+raw outputs are available from the corresponding author on reasonable request. The original
+figure scripts retain the historical labels; the revised manuscript's Fig. 10 uses the label
+"conditional benchmark" instead of "bound", without changing the plotted data.
+
 ## Data
 
 | What | Where | Licence |
