@@ -882,7 +882,7 @@ def fig_groups(conv, tab, out):
         a.set_xscale('log')
         a.set_yscale('log')
         a.set_xlim(3, 100)
-        a.set_ylim(0.05, 2500)                 # room above the data for the legend of (b)
+        a.set_ylim(0.02, 2500)                 # include the 0.030% and 0.046% points
         plain_log(a, 'x', [4, 8, 16, 32, 64])
         plain_log(a, 'y', [0.1, 1, 10, 100])
         a.set_xlabel(r'Number of groups $N$')

@@ -1,7 +1,8 @@
 # Reproducing the results from scratch
 
-This page gives the complete chain, in the order in which it was run. To redraw the figures and tables
-from the archived results only, the three commands of the main README (section 3) are enough.
+For the revised plots use [the V17 workflow](../figures/v17/README.md).
+For the earlier figures and associated tables, see section 3 of the main README.
+The steps below describe the original production calculations.
 
 All study scripts live in `solver/` and are run from that folder. Each writes only below `solver/work/`,
 `solver/logs/` and (for `p6_alma.py`) `solver/alma/`. Each has a `selftest` or `check` command; its

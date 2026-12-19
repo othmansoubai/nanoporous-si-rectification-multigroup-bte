@@ -4,11 +4,12 @@ Code, input data and scripts behind the paper
 
 > O. Soubai, Y. Abouelhanoune, M. Taibi, *Geometric Thermal Rectification in Nanoporous Silicon: Bounds and Mechanisms from the Nonlinear Phonon Boltzmann Transport Equation* (manuscript, 2026).
 
-The repository contains the solver of the nonlinear multigroup phonon Boltzmann transport equation used
-in the paper, every study script exactly as it was run, the inputs, and the scripts that draw every figure
-and write every data table of the paper and its Supplementary Material from the archived results.
-Every number of the figures and tables is in `data/`. The raw outputs of the production runs (result
-archives, about 250 MB) are available from the corresponding author on request: see [Data](#data).
+This repository contains the transport solver, study scripts, selected inputs and
+processed results. To regenerate the 14 revised figures, use the
+[versioned plotting workflow](figures/v17/README.md). It reads six original
+archives and the kernel CSV in this repository. Raw archives and additional
+validation files are available from the corresponding author on reasonable request.
+See [Data](#data).
 
 **Related repositories.** Two earlier studies of the same line have their own repositories:
 [othmansoubai/nanoporous-bte-rectification-reference](https://github.com/othmansoubai/nanoporous-bte-rectification-reference)
@@ -28,7 +29,8 @@ solver/                 the solver and all study scripts (one folder, as in the 
                         angular convergence, fields, pore arrangements, almaBTE chain (see table 3)
   inputs/, reference/   four-group model of the October chain, reference values used by the checks
   archive/              archived meshes and accepted states of the mesh family G1-G4
-figures/                p6_figures.py (Figs. 1-8), p6_arrange_figures.py (Figs. 9-11, S1-S3)
+figures/v17/            revised figures 1-11 and S1-S3, input checks and print checks
+figures/                earlier plotting scripts and table generation
 supplement_tables/      make_supplement_tables.py (Tables S1, S2, S5, S11) and its small inputs
 data/                   source data: the summary files of every study and the tables written by
                         the figure scripts (CSV, JSON, LaTeX); materials/Si_Tm300_tm.zip
@@ -58,10 +60,18 @@ python tools/machine_check.py
 mesh G3) and must print `R = +0.110267053 %` and `machine check PASS`. The same value was checked before
 every production run, on every machine.
 
-## 3. Regenerate every figure and table of the paper
+## 3. Rebuild the figures and tables
 
-This needs the result archives (see [Data](#data)). Without them, the numbers behind every figure and
-table can be read in `data/outputs/` and `data/summaries/`.
+For the revised artwork, follow [the V17 instructions](figures/v17/README.md).
+They include a separate environment and a single build command. They also
+explain which original results to obtain for each figure.
+
+### Earlier artwork and associated tables
+
+The following commands reproduce the earlier analysis outputs using
+the original archive set. The earlier Figure 3 now also uses a 0.02% lower
+limit to include both low points. For the additional benchmarks in
+Supplement Tables S13–S15, contact the corresponding author.
 
 1. Put the result archives in a folder, for example `archives/`
    next to the repository, and check them:
@@ -91,14 +101,8 @@ table can be read in `data/outputs/` and `data/summaries/`.
    Each script ends with `ALL CHECKS PASSED`. Outputs: `figures/p6_figures_out/`,
    `figures/arrange_figs/`, `supplement_tables/tables/`.
 
-**What to expect.** Every CSV and LaTeX table is byte-identical to the copies in `data/outputs/`, and
-every number printed by the checks is the same, with the versions of `requirements.txt` and with newer
-ones (tested: numpy 2.5.3, scipy 1.18.1, matplotlib 3.11.2).
-The drawings themselves depend slightly on the matplotlib version (tick placement on logarithmic axes,
-glyph rendering). The figures of the paper were drawn with matplotlib 3.11.2 for Figs. 1-8
-(`p6_figures.py`; Python 3.13, numpy 2.5.3) and with matplotlib 3.9.2 for Figs. 9-11 and S1-S3
-(`p6_arrange_figures.py`; Python 3.11, numpy 2.1.3); with these versions the regenerated figures are
-pixel-identical to the manuscript figures.
+The table below maps the earlier scripts to their inputs and outputs.
+The versioned workflow generates numbered PDFs for the revised manuscript.
 
 | Paper item | Script | Inputs (result archives) | Output |
 |---|---|---|---|
