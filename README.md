@@ -7,8 +7,9 @@ Code, input data and scripts behind the paper
 This repository contains the transport solver, study scripts, selected inputs and
 processed results. To regenerate the 14 revised figures, use the
 [versioned plotting workflow](figures/v17/README.md). It reads six original
-archives and the kernel CSV in this repository. Raw archives and additional
-validation files are available from the corresponding author on reasonable request.
+archives and the kernel CSV in this repository. Download the
+[six figure archives](https://github.com/othmansoubai/nanoporous-si-rectification-multigroup-bte/releases/tag/v17-data) from the V17 data release.
+Additional validation materials are available from the corresponding author on reasonable request.
 See [Data](#data).
 
 **Related repositories.** Two earlier studies of the same line have their own repositories:
@@ -174,7 +175,8 @@ figure scripts retain the historical labels; the revised manuscript's Fig. 10 us
 |---|---|---|
 | Code (all `.py`, `.sh`) | this repository | MIT (`LICENSE`) |
 | Inputs, reference files, source data (`solver/inputs`, `solver/reference`, `solver/archive`, `data/`, `supplement_tables/inputs`, `verification/`) | this repository | CC BY 4.0 (`LICENSE-DATA.md`) |
-| Raw outputs of every production run (result archives, zip files, about 250 MB in all) | available from the corresponding author on reasonable request | CC BY 4.0 |
+| Six archives used to reproduce the 14 figures | [V17 data release](https://github.com/othmansoubai/nanoporous-si-rectification-multigroup-bte/releases/tag/v17-data) | CC BY 4.0 |
+| Other production archives | Available from the corresponding author on reasonable request | CC BY 4.0 |
 
 `docs/ARCHIVES.md` lists each archive with its md5, size, the script and run that produced it, and the
 figures and tables it feeds.

@@ -6,8 +6,8 @@ folder. The build reads archived results and the repository's
 
 ## Inputs
 
-Obtain the six archives from the corresponding author and place them in
-one directory. Keep each ZIP intact. The build verifies their SHA-256
+Download the six ZIP files listed below from the [V17 data release](https://github.com/othmansoubai/nanoporous-si-rectification-multigroup-bte/releases/tag/v17-data).
+Place them together in one directory. Keep each ZIP intact. The build verifies their SHA-256
 checksums against [inputs.sha256](inputs.sha256).
 
 | Input | Main use |

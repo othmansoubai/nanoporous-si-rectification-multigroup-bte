@@ -3,7 +3,7 @@
 763a9876e42af88aa4638653ead089b2  CITATION.cff
 57e937d8cf978b86c70e52984d7ece08  LICENSE
 403dbdcca97b1501dd82acf66feea7fc  LICENSE-DATA.md
-e5056779639d33fec9f97335607caf60  README.md
+bb3949e9a51c0a5a53604e9c15ebe4dc  README.md
 c0afc6d8d7f5bd7cb38b3998ae20f604  data/README.md
 dd6d60be2762ee3b4970aaa5bbf9f1e7  data/materials/Si_Tm150_f300.zip
 3982902bfc661b31270838f2855abec4  data/materials/Si_Tm150_tm.zip
@@ -65,12 +65,12 @@ b3b9e728d8c3c1db5516020e3b7bf06b  data/summaries/four_group_temperature_phaseA/t
 25fad577414e8125fd5ab1fef9e49c46  data/summaries/four_group_temperature_phaseA/tempmap_table.csv
 261d19ee5ea12123f4a76871c754ec87  data/summaries/four_group_temperature_phaseB/tempmap_summary.json
 0478299075ea9fade7ec5bc6ce80059c  data/summaries/four_group_temperature_phaseB/tempmap_table.csv
-fe4b97900cd90365e0ed9a79e376ab44  docs/ARCHIVES.md
+12ebcfd44d5ab84a9796e77bad945c31  docs/ARCHIVES.md
 a7205bbc6d4412fe2a822c31127b1eaa  docs/PROVENANCE.md
 89b294731291ab3808ceb1cfd9e9c67a  docs/REPRODUCE.md
 89e4c1ece3d5f786e56d5fd7dec944c9  figures/p6_arrange_figures.py
 b7d1603e06c205dcfb8528ddb65e0dd7  figures/p6_figures.py
-8b38fa6f2f59daccd6811a8f346d9d71  figures/v17/README.md
+4bb2384a7319b6e6b5a386785db26d45  figures/v17/README.md
 613041ee1818e846649d6c40dfab2740  figures/v17/build_v17.py
 79878b4a908a8900b73f08510668aa0f  figures/v17/inputs.sha256
 e91a85c916211079c29a0f9e8504b37e  figures/v17/kernel_from_csv.py

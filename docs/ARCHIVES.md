@@ -1,8 +1,9 @@
 # Result archives
 
-Every production run wrote one zip archive. The archives (about 250 MB in all) are kept unchanged by the
-authors and are available from the corresponding author on reasonable request;
-`python tools/check_archives.py <folder>` identifies them by md5 on receipt.
+Download the [six V17 figure archives](https://github.com/othmansoubai/nanoporous-si-rectification-multigroup-bte/releases/tag/v17-data) to
+[rebuild the 14 figures](../figures/v17/README.md). The table below also lists earlier
+and additional runs. Other archives are available from the corresponding author on
+reasonable request. Run `python tools/check_archives.py <folder>` to identify the files by MD5.
 
 "Figures" marks the eight archives read by the figure and table scripts (`figures/`,
 `supplement_tables/`). The other archives hold the runs whose numbers are quoted in the text and in the
