@@ -16,7 +16,7 @@
 #   4. maps   : density maps at L = 100 nm (reference design and centred control)
 #   5. summary and ../p6_specdesign_results.zip; then switch-off if P6_SHUTDOWN=1
 # Resumable: start it again after an interruption; finished cases are skipped.
-# Prepared with Claude for O. Soubai, 23 November 2026.
+# Prepared for O. Soubai, 23 November 2026.
 # ------------------------------------------------------------------------------------------
 PY=${PY:-python3}
 export MPLBACKEND=Agg OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 MKL_NUM_THREADS=2
@@ -25,7 +25,7 @@ cd "$(dirname "$0")"
 mkdir -p logs
 CPUS=$(getconf _NPROCESSORS_ONLN)
 MEM=$(awk '/MemTotal/ {printf "%d", $2/1e6}' /proc/meminfo)
-stop() { echo; echo "STOPPED: $1"; echo "Send run_p6_aws_design.out (and the log named above) to Claude."; exit 1; }
+stop() { echo; echo "STOPPED: $1"; echo "Check run_p6_aws_design.out and the log named above for details."; exit 1; }
 nproc_for() {
   local need=$1 n c
   n=$(( (MEM - 4) / need )); c=$(( CPUS / 2 ))

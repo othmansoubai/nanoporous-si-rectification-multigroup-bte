@@ -36,12 +36,12 @@ ACCURACY
     in p6_groups.py (F0) require this solver to give the archived R(G3) = +0.110267053 % within
     2e-9, the direct solver's R, k, kF, kR for 8 groups within 1e-9, and split invariance.
 
-MEASURED (Claude, local, 2 cores; frozen direct solver in brackets)
+MEASURED (local test, 2 cores; frozen direct solver in brackets)
     G3 mesh, 300 K, 30 nm: 4 groups 3.5 s / 0.16 GB (3.7 s / 0.49 GB), 8 groups 8 s / 0.23 GB
     (22 s / 1.2 GB), 16 groups 17 s / 0.35 GB (158 s / 3.4 GB); identical R to the last digit.
     G5c, 37 groups (log8): 213 s / 2.9 GB; G6c: 475 s / 5.6 GB.
 
-Prepared with Claude for O. Soubai, 20 November 2026.
+Prepared for O. Soubai, 20 November 2026.
 """
 
 import inspect

@@ -30,7 +30,7 @@ share the same wall polygon (checked); only the interior triangulation changes.
 All solves use the fast exact steady solver of p6_adjoint (upwind scheme, Newton/chord).
 
 PRE-REGISTERED ANALYSIS (fixed 10 Nov 2026; N1 amended the same day after the G3/G4 script
-test on Claude's machine and BEFORE any G5c-G7c ensemble was run: Algorithms 5 and 1 put 3-11 %
+test on a separate machine and BEFORE any G5c-G7c ensemble was run: Algorithms 5 and 1 put 3-11 %
 more triangles in the same size field, i.e. a slightly smaller h, so their values are first
 moved to the level's reference h along the common trend before the spread is taken)
   N1  common slope a from an unweighted first-order fit R = c + a h of ALL off-centre ensemble
@@ -60,7 +60,7 @@ SUBCOMMANDS
              skipped); writes after every solve.
   summary    prints the table, N1, N2 and Rule M; writes JSON/CSV and Fig_meshnoise.
 
-Prepared with Claude for O. Soubai, 10 Nov 2026. Every number comes from running it.
+Prepared for O. Soubai, 10 Nov 2026. Every number comes from running it.
 """
 
 import argparse

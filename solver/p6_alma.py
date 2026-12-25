@@ -21,7 +21,7 @@ It reproduces the ARCHIVED chain, with nothing new in the physics:
 PRE-REGISTERED ACCEPTANCE (fixed 11 Nov 2026, before any 32^3 run of this script)
   A1  smoke test: the 8^3 mode table at 300 K has the SHA-256 of the archived Phase 13 file
       (00596d49...). It proves that the compiled programs and the silicon inputs are the same
-      as in October. (Checked by Claude on a different machine: 8^3, 12^3, 16^3 and 24^3 are
+      as in October. (Checked on a different machine: 8^3, 12^3, 16^3 and 24^3 are
       byte-identical to the archived Phase 13 files, with and without MPI.)
   A2  the five 32^3 tables at 250, 275, 300, 325 and 350 K have the SHA-256 of the archived
       Phase 15 files. If a file is not byte-identical, it is compared number by number and
@@ -43,7 +43,7 @@ SUBCOMMANDS
   all      build, smoke, h5, sweep, check in this order (for a background run)
 
 Nothing outside this folder is touched, except the apt packages.
-Prepared with Claude for O. Soubai, 11 Nov 2026. Every number comes from running it.
+Prepared for O. Soubai, 11 Nov 2026. Every number comes from running it.
 """
 
 import argparse

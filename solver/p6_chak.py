@@ -37,7 +37,7 @@ BEFORE any calculation on these structures; ambiguities are listed with the choi
     C 24 / 35 (34 in Fig. 7); D 31 (32 in Fig. 4) / 44 (45 in Fig. 4); E ~22; F 45 (44 in Fig. 7);
     G ~31 (32 in Fig. 7). No uncertainties given.
 
-Prepared with Claude for O. Soubai, 27 November 2026.
+Prepared for O. Soubai, 27 November 2026.
 """
 
 R_PORE = 25.0

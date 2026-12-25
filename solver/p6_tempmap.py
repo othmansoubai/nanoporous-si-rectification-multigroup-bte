@@ -75,7 +75,7 @@ SUBCOMMANDS
               per T_m, grouping and level -> run different T_m in parallel processes
   summary     tables (rules E, G, U), JSON/CSV and Fig_tempmap (140 mm, 300 dpi)
 
-Nothing outside this folder is touched. Prepared with Claude for O. Soubai, 12 Nov 2026.
+Nothing outside this folder is touched. Prepared for O. Soubai, 12 Nov 2026.
 Every number comes from running it.
 """
 

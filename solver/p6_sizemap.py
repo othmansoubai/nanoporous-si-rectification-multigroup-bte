@@ -47,7 +47,7 @@ SUBCOMMANDS
   summary    tables, rule E, rule B, optional overlay of the independent-channel prediction
              from the Stage 2a kernel; JSON/CSV and Fig_sizemap (140 mm, 300 dpi)
 
-Prepared with Claude for O. Soubai, 10 Nov 2026. Every number comes from running it.
+Prepared for O. Soubai, 10 Nov 2026. Every number comes from running it.
 """
 
 import argparse

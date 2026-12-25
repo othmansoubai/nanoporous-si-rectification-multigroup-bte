@@ -24,7 +24,7 @@ CHECKS (fixed 16 Nov 2026; the mesh is installed only if I1, I3 and one of I2/I4
       (your own record from the day the mesh was made)
   I3  geometry: the frozen checks of p6_design.check_design_mesh for the reference design
       (pore centre 0.35 L, radius 0.18 L)
-  I4  its content hash equals the hash of the mesh regenerated independently by Claude with the
+  I4  its content hash equals the hash of the mesh regenerated independently with the
       same recipe (adeee36c...); information if I2 passes, sufficient if no manifest is found
 
 WHAT IT WRITES
@@ -32,7 +32,7 @@ WHAT IT WRITES
   This REPLACES the mesh that Gmsh generated on this machine; that file is first renamed to
   x0.35_r0.18_mesh_local_gmsh.npz and is not used any more.
 
-Prepared with Claude for O. Soubai, 16 Nov 2026.
+Prepared for O. Soubai, 16 Nov 2026.
 """
 
 import argparse
@@ -49,7 +49,7 @@ BASE = Path(__file__).resolve().parent
 sys.path.insert(0, str(BASE))
 
 STAGE0_TRIANGLES = {'G5c': 9875, 'G6c': 19995, 'G7c': 38782}
-CLAUDE_CONTENT_SHA256 = {'G7c': 'adeee36c432a2e13863e13e78f8afc0da6a318f611e9b0d39fffeb33026bf1e4'}
+REFERENCE_MESH_CONTENT_SHA256 = {'G7c': 'adeee36c432a2e13863e13e78f8afc0da6a318f611e9b0d39fffeb33026bf1e4'}
 REFERENCE = (0.35, 0.18)
 
 
@@ -133,13 +133,13 @@ def main():
     shown = ', '.join(f'{k} {float(v):.3g}' for k, v in info.items()) if isinstance(info, dict) else str(info)
     print(f'I3  {ok(i3)}  geometry of the reference design ({shown})')
 
-    i4 = chash == CLAUDE_CONTENT_SHA256.get(level)
-    print(f'I4  {"PASS" if i4 else "different"}  content hash against the mesh regenerated independently '
-          f'by Claude ({CLAUDE_CONTENT_SHA256.get(level, "-")[:16]}...)')
+    i4 = chash == REFERENCE_MESH_CONTENT_SHA256.get(level)
+    print(f'I4  {"PASS" if i4 else "different"}  content hash against the independently regenerated '
+          f'mesh ({REFERENCE_MESH_CONTENT_SHA256.get(level, "-")[:16]}...)')
 
     good = i1 and i3 and (i2 is True or (i2 is None and i4))
     if not good:
-        print('\nNOT INSTALLED. Send this output to Claude.')
+        print('\nNOT INSTALLED. Review checks I1 through I4 above.')
         return 1
 
     out = BASE / 'work' / 'meshes' / 'design' / level / f'x{REFERENCE[0]:.2f}_r{REFERENCE[1]:.2f}_mesh.npz'
@@ -159,7 +159,7 @@ def main():
     with np.load(out, allow_pickle=False) as f:               # read back: the installed file is the Stage 0 mesh
         back = content_sha256(f['nodes'], f['triangles']) == chash
     print(f'installed: {out}   (read back {ok(back)})')
-    print('\nMESH IMPORTED' if back else '\nREAD-BACK FAILED. Send this output to Claude.')
+    print('\nMESH IMPORTED' if back else '\nREAD-BACK FAILED. Check the installed mesh before continuing.')
     print('Next:  python p6_tempmap.py meshes      (must end with MESHES READY)')
     return 0 if back else 1
 

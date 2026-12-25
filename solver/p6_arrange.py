@@ -47,7 +47,7 @@ STAGE 2 (fixed 28 November 2026, before any stage-2 run)
       gray_A100_G4s_nd16_v3 (re-run, rule V3).
     New coarse mesh levels (same recipe): G1s wall 2.00 / far 10.0 nm, G2s 1.40 / 7.00 nm.
     WHY the angular check is done this way. 32 directions for silicon fit only on a coarse mesh. But the
-    gray probes (Claude, local, 28 Nov) show that the 16-vs-32 difference of R GROWS as the mesh is
+    gray probes (local test, 28 Nov) show that the 16-vs-32 difference of R GROWS as the mesh is
     refined (numerical diffusion of a coarse mesh smears the ray effects), basic array A100:
         G1s +4.0 %   G2s +5.5 %   G4s +7.0 %   G5s +7.6 %      (staggered C100: G1s +1.5 %, G4s +2.7 %)
     So the coarse silicon value is NOT the answer; what it measures is how much larger or smaller the
@@ -166,7 +166,7 @@ USAGE (in the p6_tempmap folder of the production run, with p6_groups v2 and p6_
     python p6_arrange.py one --case Si_N2_G5s        # one case (used by run)
     python p6_arrange.py summary                     # rules, tables -> arrange_summary.json, table_arrange.csv
 
-Prepared with Claude for O. Soubai, 27 November 2026 (version 1: same day, superseded before any run).
+Prepared for O. Soubai, 27 November 2026 (version 1: same day, superseded before any run).
 """
 
 import argparse
@@ -341,7 +341,7 @@ def install_nd(nd):
 
 # -----------------------------------------------------------------------------------------------------
 # VERSION 3: GMRES on the temperature (Schur) system with a cap on restart cycles.
-# Found on 28 Nov (Claude, local, silicon basic array on G1s, 16 directions): in one adjoint solve the
+# Found on 28 Nov (local test, silicon basic array on G1s, 16 directions): in one adjoint solve the
 # right-hand side of the Schur system was tiny (norm 1.3e-5), so the relative tolerance 1e-13 asked for an
 # absolute residual of 1.3e-18, below what double precision can reach for this operator. SciPy's GMRES
 # then stagnates (its inner estimate was 6e-25, the true residual stayed above the target) and runs to its
@@ -482,7 +482,7 @@ def estimate_gb(name):
       - the same settings already computed (a re-run): 1.10 x its measured peak;
       - silicon with the gray counterpart computed: 1 + 37 x (gray peak - 0.14 GB), because the fast
         solver stores one sparse LU per phonon group, all groups with the same sparsity. 0.14 GB is the
-        gray process without its LU, fitted on Si_A100_G1s_nd16 (Claude, local, 28 Nov: 3.56 GB measured,
+        gray process without its LU, fitted on Si_A100_G1s_nd16 (local test, 28 Nov: 3.56 GB measured,
         gray counterpart 0.21 GB); on the square cell the rule is conservative (T5: 15.9 GB estimated,
         11.4 GB measured). At least 1.4 GB per million unknowns (the same local case: 1.29);
       - otherwise the version-2 rule below (conservative).
@@ -1087,7 +1087,7 @@ def cmd_stage2(args):
 
     def stop(why):
         lock.unlink(missing_ok=True)
-        print(f'\nSTOPPED: {why}\nSend stage2.out (and the log named above) to Claude.', flush=True)
+        print(f'\nSTOPPED: {why}\nCheck stage2.out and the log named above for details.', flush=True)
         part = BASE.parent / 'p6_arrange_stage2_partial.zip'
         write_zip(part, partial=True)
         print(f'partial results: {part}', flush=True)

@@ -1,6 +1,12 @@
 # Provenance: which version of each script produced which result
 
-Every script in this repository is the exact file that ran (md5 below; `MANIFEST.md5` lists every file).
+The short MD5 values below identify the historical script versions. For the current
+files, use [MANIFEST.md5](../MANIFEST.md5). Relative to commit `33030ff`, the
+study scripts, runners and plotting scripts have revised comments and diagnostics.
+The mesh import check uses a more descriptive constant name for the same reference
+hash. The numerical methods, acceptance criteria and archived inputs are unchanged.
+The manuscript declaration describes the assistance used to develop the code.
+
 Each script states in its header the acceptance rules that were fixed before it was run; a run was used
 only if its rules passed. Dates are 2026, times UTC.
 

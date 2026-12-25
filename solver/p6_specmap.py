@@ -18,9 +18,9 @@ WHAT IT COMPUTES (all fixed 22 November 2026, before any run)
                 150, 200, 300, 500, 700 nm, on G5c and G6c. A (T_m, L) point is run only if it
                 is resolved on BOTH levels: the groups with Lambda_g < 2 h_max L carry at most
                 2 % of kappa_x (rule E of p6_groups). The grid extends to 700 nm because with the
-                converged spectrum the maximum moves to larger cells (Claude's independent-
+                converged spectrum the maximum moves to larger cells (independent-
                 channel estimate: ~400 nm at 150 K, ~120 nm at 300 K, ~40 nm at 700 K).
-                In Claude's check about 124 points are resolved (248 runs).
+                The preliminary check resolved about 124 points (248 runs).
     stage peak  for each T_m, the grid size with the largest two-level R_inf and its two
                 neighbours are rerun on G7c (three-level h -> 0 at the maximum, as phase B did
                 for the whole map). If the largest value is at the end of the resolved range, the
@@ -67,7 +67,7 @@ USAGE (in ~/paper6/p6_tempmap, after p6_groups v2 has run and its summary exists
     G7c ~20 min / ~11 GB per case. Map ~23 h of one process (~6 h with 4), peak ~3.5 h with 4,
     bias ~25 min. log16 (if rule NB chooses it) about twice as long.
 
-Prepared with Claude for O. Soubai, 22 November 2026. Every number in the results comes from
+Prepared for O. Soubai, 22 November 2026. Every number in the results comes from
 running it. Nothing in the frozen code is changed (it uses p6_groups.py and p6_fastsolve.py).
 """
 

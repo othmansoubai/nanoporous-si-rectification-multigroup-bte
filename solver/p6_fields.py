@@ -52,7 +52,7 @@ USAGE (in ~/p6_tempmap on the AWS instance, after the angular run)
     Cost (measured locally, 2 cores): 8 directions on G6c ~6 GB and ~10-13 min; 32 directions
     ~24 GB and ~1 h (AWS ~15 % faster).
 
-Prepared with Claude for O. Soubai, 26 November 2026. Uses p6_angular.py and p6_groups.py (v2)
+Prepared for O. Soubai, 26 November 2026. Uses p6_angular.py and p6_groups.py (v2)
 unchanged. Every number in the results comes from running it.
 """
 

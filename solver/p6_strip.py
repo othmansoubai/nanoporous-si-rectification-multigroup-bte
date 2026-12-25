@@ -35,7 +35,7 @@ WHAT THIS MODULE DOES (nothing frozen is edited)
     4. check_strip_mesh(...): solid area against the exact value, wall nodes on their circles,
        seam solid lengths equal at y = 0 and y = H, contact lengths equal to H.
 
-Prepared with Claude for O. Soubai, 27 November 2026.
+Prepared for O. Soubai, 27 November 2026.
 """
 
 import math

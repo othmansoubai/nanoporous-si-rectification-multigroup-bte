@@ -24,7 +24,7 @@
 #          P6_SHUTDOWN=1 switches the instance off at the end (stop, not terminate: the disk and
 #          the results stay).
 #
-# Prepared with Claude for O. Soubai, 25-26 November 2026. It only calls p6_angular.py; every
+# Prepared for O. Soubai, 25-26 November 2026. It only calls p6_angular.py; every
 # rule is in its header.
 # ------------------------------------------------------------------------------------------
 PY=${PY:-python3}
@@ -36,7 +36,7 @@ CPUS=$(getconf _NPROCESSORS_ONLN)
 MEM=$(awk '/MemTotal/ {printf "%d", $2/1e6}' /proc/meminfo)
 
 stop() {                              # message, and (with P6_SHUTDOWN=1) switch off so nothing is billed
-  echo; echo "STOPPED: $1"; echo "Send run_p6_aws_angular.out (and the log named above) to Claude."
+  echo; echo "STOPPED: $1"; echo "Check run_p6_aws_angular.out and the log named above for details."
   if [ "${P6_SHUTDOWN:-0}" = "1" ]; then echo "switching the instance off in 2 minutes (stop, not terminate)"; sudo shutdown -h +2; fi
   exit 1
 }

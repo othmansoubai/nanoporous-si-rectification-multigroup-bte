@@ -40,7 +40,7 @@ python -c "import numpy, scipy, gmsh; print('numpy', numpy.__version__, '| scipy
 echo; echo "===== 1. machine check (must end with SELFTEST ALL PASSED) ====="
 python -u p6_groups.py selftest --solver-only | tee logs/groups_selftest.txt
 if ! grep -q "SELFTEST ALL PASSED" logs/groups_selftest.txt; then
-  echo "STOPPED: the machine check failed. Send this file to Claude."; exit 0
+  echo "STOPPED: the machine check failed. See logs/groups_selftest.txt for details."; exit 0
 fi
 
 echo; echo "===== 2. runs: 108 cases, four processes ====="

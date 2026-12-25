@@ -20,14 +20,14 @@
 #                 chooses the converged grouping) -> safety zip ../p6_groups_results.zip
 #   4. specmap  : check (gate: CHECK ALL PASSED), map, peak (G7c), bias, summary
 #                 -> safety zip ../p6_specmap_results.zip
-#   5. final zip ../p6_aws_results.zip (everything Claude needs)
+#   5. final zip ../p6_aws_results.zip (results and run logs)
 #
 # Processes: 2 threads each; their number is chosen from the cores and the memory per stage
 # (estimated memory per case: groups runs 12 GB, map 7 GB (log8) / 12 GB (log16), G7c 13 GB
 # (log8) / 24 GB (log16)). Set P6_NPROC=n to force n. Set P6_SHUTDOWN=1 to switch the instance
 # off (stop, not terminate) at the end, so it costs nothing until you download the results.
 #
-# Prepared with Claude for O. Soubai, 23 November 2026. It only calls the delivered scripts
+# Prepared for O. Soubai, 23 November 2026. It only calls the delivered scripts
 # (p6_alma.py, p6_groups.py v2, p6_specmap.py); every rule is in their headers.
 # ------------------------------------------------------------------------------------------
 PY=${PY:-python3}
@@ -38,7 +38,7 @@ mkdir -p logs
 CPUS=$(getconf _NPROCESSORS_ONLN)
 MEM=$(awk '/MemTotal/ {printf "%d", $2/1e6}' /proc/meminfo)
 
-stop() { echo; echo "STOPPED: $1"; echo "Send run_p6_aws.out (and the log named above) to Claude."; exit 1; }
+stop() { echo; echo "STOPPED: $1"; echo "Check run_p6_aws.out and the log named above for details."; exit 1; }
 nproc_for() {                       # processes for a stage: min(cores/2, (memory - 4) / GB per case)
   local need=$1 n c
   n=$(( (MEM - 4) / need )); c=$(( CPUS / 2 ))

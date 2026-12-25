@@ -13,7 +13,7 @@
 #   2. runs   : the three cases at the same time (30_8, 100_8 ~12 min; 100_32 ~1 h; ~36 GB together)
 #   3. summary and ../p6_fields_results.zip; then switch-off if P6_SHUTDOWN=1 (also if a gate fails)
 # Resumable: start it again after an interruption; finished cases are skipped.
-# Prepared with Claude for O. Soubai, 26 November 2026.
+# Prepared for O. Soubai, 26 November 2026.
 # ------------------------------------------------------------------------------------------
 PY=${PY:-python3}
 export MPLBACKEND=Agg OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 MKL_NUM_THREADS=2
@@ -21,7 +21,7 @@ set -uo pipefail
 cd "$(dirname "$0")"
 mkdir -p logs
 stop() {
-  echo; echo "STOPPED: $1"; echo "Send run_p6_aws_fields.out (and the log named above) to Claude."
+  echo; echo "STOPPED: $1"; echo "Check run_p6_aws_fields.out and the log named above for details."
   if [ "${P6_SHUTDOWN:-0}" = "1" ]; then echo "switching the instance off in 2 minutes (stop, not terminate)"; sudo shutdown -h +2; fi
   exit 1
 }

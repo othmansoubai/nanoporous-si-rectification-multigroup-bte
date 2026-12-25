@@ -9,7 +9,7 @@ WHY
     Every silicon result of Paper 6 so far uses four phonon groups, each carrying one quarter of
     the bulk conductivity (Phase 15/16 rule: modes sorted by mean free path |v| tau, cut at the
     quartiles of the cumulative conductivity). A referee will ask whether four groups are enough.
-    Claude's local tests (20 November 2026, own rebuild of the mode tables, NOT thesis numbers)
+    Local tests (20 November 2026, separately rebuilt mode tables, preliminary results)
     showed that they are not, and why:
       - with 8 / 16 / 32 conductivity-quantile groups, R at 300 K and 30 nm falls from 0.177 %
         to 0.138 / 0.110 / 0.098 % and kappa_eff from 20.3 to 16.7 / 14.8 / 13.9 W/mK (G5c);
@@ -101,7 +101,7 @@ USAGE (inside the p6_tempmap folder; p6_fastsolve.py and reference/ next to this
     log8 G6c 475 s / 5.6 GB; log16 about 2x log8 (G6c ~16 min, ~11 GB). All 108 runs: about 7-8 h
     of one process, so 4 processes (MARWAN job: 8 cores, 56 GB) finish in about 2-2.5 h.
 
-Prepared with Claude for O. Soubai, 20 November 2026. Replaces version 1 of this script (never
+Prepared for O. Soubai, 20 November 2026. Replaces version 1 of this script (never
 run by Othman). Every number in the results comes from running it.
 """
 

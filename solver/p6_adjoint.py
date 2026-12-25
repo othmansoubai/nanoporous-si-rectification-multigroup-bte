@@ -73,7 +73,7 @@ results use FCT scale 0.15. Both are consistent discretisations of the same equa
 must converge to the same limit under mesh refinement; the maps command reports the
 upwind values per level so that the two mesh families can be compared.
 
-Prepared with Claude for O. Soubai, 8 Nov 2026. Every number comes from running it.
+Prepared for O. Soubai, 8 Nov 2026. Every number comes from running it.
 """
 
 import argparse

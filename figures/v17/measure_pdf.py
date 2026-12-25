@@ -20,7 +20,7 @@
 #   python measure_pdf.py --widths widths.csv                   (lines "file,printed width in mm")
 #   Needs: pymupdf (pip install pymupdf), fonttools, matplotlib.  Exit status 0 only if every file passes.
 #
-# Prepared with Claude for O. Soubai, 18 December 2026.
+# Prepared for O. Soubai, 18 December 2026.
 # =====================================================================================================
 import argparse
 import os

@@ -141,7 +141,7 @@ CHECKS (fixed 27 November 2026, before the stage-1 results were seen)
     A failed check is reported; the figures are still drawn (marked nowhere) so that the failure can
     be inspected, and the script ends with exit status 1.
 
-Prepared with Claude for O. Soubai (ELLIT Lab, EST Tetouan, Abdelmalek Essaadi University), 27 November 2026;
+Prepared for O. Soubai (ELLIT Lab, EST Tetouan, Abdelmalek Essaadi University), 27 November 2026;
 version 2: 30 November 2026.
 """
 import argparse

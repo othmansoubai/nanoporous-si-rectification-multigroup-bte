@@ -109,7 +109,7 @@ USAGE (inside the p6_tempmap folder; p6_groups.py v2 and p6_fastsolve.py next to
     0.8 / 1.9 / 4.6 GB for 8 / 16 / 32 directions). All 42 runs: ~18 process-hours; the largest
     run (N_d = 64) needs ~30 GB, N_d = 32 on G6c ~24 GB.
 
-Prepared with Claude for O. Soubai, 25 November 2026. Uses p6_groups.py (v2) and
+Prepared for O. Soubai, 25 November 2026. Uses p6_groups.py (v2) and
 p6_fastsolve.py unchanged. Every number in the results comes from running it.
 """
 

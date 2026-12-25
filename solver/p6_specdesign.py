@@ -48,7 +48,7 @@ USAGE (in the p6_tempmap folder where p6_groups and p6_specmap have run)
     Cost (log8, 2 threads per process): G6c ~6-8 min / 5.6 GB, G7c ~20 min / ~13 GB, q4 a few
     minutes; scan ~11 h of one process (~3 h with 4), verify ~1 h with 4, maps ~30 min.
 
-Prepared with Claude for O. Soubai, 23 November 2026. Uses p6_groups.py (v2), p6_fastsolve.py,
+Prepared for O. Soubai, 23 November 2026. Uses p6_groups.py (v2), p6_fastsolve.py,
 p6_design.py (meshes) and p6_specmap.py (grouping choice); the frozen code is not changed.
 """
 

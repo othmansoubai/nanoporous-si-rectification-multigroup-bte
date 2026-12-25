@@ -87,7 +87,7 @@ USAGE (in the p6_tempmap folder of the production run, with p6_groups v2 and p6_
     python p6_arrange.py one --case Si_N2_G5s        # one case (used by run)
     python p6_arrange.py summary                     # rules, tables -> arrange_summary.json, table_arrange.csv
 
-Prepared with Claude for O. Soubai, 27 November 2026 (version 1: same day, superseded before any run).
+Prepared for O. Soubai, 27 November 2026 (version 1: same day, superseded before any run).
 """
 
 import argparse

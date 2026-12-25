@@ -38,7 +38,7 @@ md5sum p6_specmap.py p6_groups.py p6_fastsolve.py
 echo; echo "===== 1. check (must end with CHECK ALL PASSED) ====="
 python -u p6_specmap.py check | tee logs/specmap_check.txt
 if ! grep -q "CHECK ALL PASSED" logs/specmap_check.txt; then
-  echo "STOPPED: the check failed. Send logs/specmap_check.txt to Claude."; exit 0
+  echo "STOPPED: the check failed. See logs/specmap_check.txt for details."; exit 0
 fi
 
 echo; echo "===== 2. map: G5c and G6c, four processes ====="

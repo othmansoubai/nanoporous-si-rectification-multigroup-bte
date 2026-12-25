@@ -42,7 +42,7 @@ SUBCOMMANDS
   verify     G7c recomputation + channel split of the top designs
   summary    tables, rule C1, design statement, Fig_design (140 mm, 300 dpi)
 
-Prepared with Claude for O. Soubai, 11 Nov 2026. Every number comes from running it.
+Prepared for O. Soubai, 11 Nov 2026. Every number comes from running it.
 """
 
 import argparse

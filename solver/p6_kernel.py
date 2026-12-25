@@ -75,7 +75,7 @@ SUBCOMMANDS
   summary             K(Kn), S(Kn), rules N, L, I, CSV/JSON and a 300-dpi figure.
 
 Everything is written under work/ and logs/ next to this script. Nothing else is touched.
-Prepared with Claude for O. Soubai, 8 Nov 2026. All numbers come from running it.
+Prepared for O. Soubai, 8 Nov 2026. All numbers come from running it.
 """
 
 import argparse

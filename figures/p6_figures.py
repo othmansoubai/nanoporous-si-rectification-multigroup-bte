@@ -71,7 +71,7 @@ OUTPUTS (p6_figures_out/): the figures as PDF (vector) and PNG (300 dpi), 160 mm
     table_design.csv (Table S8), table_angular.csv (Table S5), table_maps.csv and table_fields.csv
     (Section 4.4 of the paper).
 
-Prepared with Claude for O. Soubai, 24-27 November 2026 (versions 6 and 7: 25 November; 8: 26 November; 9: 27 November).
+Prepared for O. Soubai, 24-27 November 2026 (versions 6 and 7: 25 November; 8: 26 November; 9: 27 November).
 """
 
 import argparse

@@ -20,7 +20,7 @@
 #               ../p6_tempmap_results_phaseB.zip
 #
 # Resumable: run it again after an interruption; finished cases are skipped.
-# Prepared with Claude for O. Soubai, 18 Nov 2026.
+# Prepared for O. Soubai, 18 Nov 2026.
 # ------------------------------------------------------------------------------------------
 PY=${PY:-python3}
 LEVEL=${P6_LEVEL:-G7c}                 # G7c in production (another level only for testing)
@@ -29,7 +29,7 @@ export MPLBACKEND=Agg OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 MKL_NUM_THREADS=2
 set -uo pipefail
 cd "$(dirname "$0")"
 mkdir -p logs
-stop() { echo; echo "STOPPED: $1"; echo "Send this output to Claude."; exit 1; }
+stop() { echo; echo "STOPPED: $1"; echo "Check the preceding log messages before restarting."; exit 1; }
 
 echo "host $(hostname)  start $(date -u +%FT%TZ)  cpus $(nproc)  level $LEVEL"
 "$PY" -c "import sys, numpy, scipy; print('python', sys.version.split()[0], '| numpy', numpy.__version__, '| scipy', scipy.__version__)" \
